@@ -1,0 +1,26 @@
+---
+title: "What comes after beads-2 / dev-2?"
+config:
+  flowchart:
+    rankSpacing: 22
+    nodeSpacing: 16
+    wrappingWidth: 300
+---
+flowchart TB
+  E1["`**1 · Identity**<br/>Name the agent on the task`"]
+  E2["`**2 · Dispatch — next**<br/>Tag a task; launch safely`"]
+  E3["`**3 · Enforcement and review**<br/>Require evidence; review from a card`"]
+  E4["`**4 · Real work mix**<br/>Plan, research, private areas`"]
+  E5["`**5 · Optional convenience**<br/>Answer gates; show counts and goals`"]
+  E1 -->|"land and verify"| E2
+  E2 -.->|"planned next"| E3
+  E3 -.->|"planned next"| E4
+  E4 -.->|"optional later"| E5
+  classDef focus fill:#E8F1FB,stroke:#3B78C2,stroke-width:1.5px,color:#0F2E52
+  classDef outcome fill:#E7F5EC,stroke:#2E7D4F,stroke-width:1.5px,color:#123D24
+  classDef muted fill:#F3F4F6,stroke:#6B7280,stroke-width:1.5px,color:#1F2937
+  classDef proposed stroke-dasharray:5 3
+  class E1 outcome
+  class E2 focus
+  class E3,E4,E5 muted
+  class E2,E3,E4,E5 proposed

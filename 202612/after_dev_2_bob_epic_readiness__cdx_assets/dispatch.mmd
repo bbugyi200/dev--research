@@ -1,0 +1,26 @@
+---
+title: "What must survive a dispatch crash?"
+config:
+  sequence:
+    actorMargin: 14
+    messageMargin: 22
+    diagramMarginX: 4
+    diagramMarginY: 8
+    width: 105
+    height: 40
+---
+sequenceDiagram
+  autonumber
+  actor H as Bryan
+  participant B as Bob vault
+  participant X as bob-sase bridge
+  participant S as SASE
+  H->>B: Add #35;agent
+  X->>B: Read settled,<br/>eligible snapshot
+  X->>S: Ensure draft bead<br/>and request identity
+  X->>B: Guarded claim:<br/>consume tag, add link
+  X->>S: Submit launch,<br/>persist correlation
+  Note over X,S: Unknown outcome:<br/>hold and reconcile
+  S-->>X: Run, gates and<br/>final host outcome
+  X->>B: Deliver return,<br/>review after host success
+  H->>B: Accept, drop or<br/>request new generation
