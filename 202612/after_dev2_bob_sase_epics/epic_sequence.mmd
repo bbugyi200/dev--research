@@ -1,0 +1,33 @@
+---
+title: "What follows beads-2 once it becomes dev-2?"
+accTitle: "Bob to SASE epic sequence after identity"
+accDescr: "beads-1 is a parallel public-repo epic. beads-2 is identity. The next launch is the dispatch loop, then enforcement, Bryan's real mix, and optional delight."
+config:
+  flowchart:
+    rankSpacing: 18
+    nodeSpacing: 18
+    wrappingWidth: 260
+---
+flowchart TD
+  subgraph NOW["In progress today"]
+    direction TB
+    B1["`**beads-1 → dev-1**<br/>Public repos, parallel`"]
+    B2["`**beads-2 → dev-2**<br/>Identity: name the agent`"]
+  end
+  E2["`**Next launch: dispatch**<br/>#agent becomes a worker`"]
+  E3["`**Then: enforcement**<br/>launch: auto and return`"]
+  E4["`**Then: real mix**<br/>plan, research, Delegate`"]
+  E5["`**Optional: delight**<br/>card gates and counts`"]
+  B2 ==>|"land plus live pilot"| E2
+  E2 -->|"core launch later"| E3
+  E3 -->|"modes after that"| E4
+  E4 -.->|"if still loved"| E5
+  B1 -.->|"changes public_ok math"| E2
+  classDef focus fill:#E8F1FB,stroke:#3B78C2,stroke-width:1.5px,color:#0F2E52
+  classDef outcome fill:#E7F5EC,stroke:#2E7D4F,stroke-width:1.5px,color:#123D24
+  classDef muted fill:#F3F4F6,stroke:#6B7280,stroke-width:1.5px,color:#1F2937
+  class B2,E2 focus
+  class E3,E4 outcome
+  class B1,E5 muted
+  class E5 proposed
+  style NOW fill:none,stroke:#3B78C2

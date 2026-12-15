@@ -1,0 +1,26 @@
+---
+title: "What does the dispatch epic do?"
+accTitle: "Dispatch loop from hash agent to review"
+accDescr: "Bryan tags a task. The bob-sase bridge on athena reads settled requests, drafts a bob task bead, reuses bind as the claim, and submits the existing launch API. SASE runs the worker. The bridge harvests into the agent note. Bryan settles the Bob task."
+config:
+  sequence:
+    actorMargin: 14
+    messageMargin: 18
+    diagramMarginX: 4
+    width: 120
+---
+sequenceDiagram
+  autonumber
+  actor B as Bryan
+  participant V as bob vault
+  participant X as bridge on athena
+  participant S as SASE
+  B->>V: add #35;agent
+  X->>V: scan settled requests
+  X->>S: draft task(bob) bead
+  X->>V: bind claim, tag to link
+  X->>S: submit existing launch API
+  Note over S: worker name is bead id
+  X->>S: harvest run facts
+  X->>V: refresh agent note
+  B->>V: review chip, then [x]
