@@ -1,0 +1,24 @@
+---
+title: "Where would epic 2 create a duplicate agent note?"
+accTitle: "Claim-before-launch identity seam"
+accDescr: "The bridge drafts an open bob bead and claims the task before any run exists. It then launches the bead with feedback that carries the bob macro. The macro pre-step binds again with the real run key; it must adopt the claimed note rather than add a numbered second note. Post-steps then record the return on the same note."
+config:
+  sequence:
+    actorMargin: 18
+    messageMargin: 20
+    diagramMarginX: 4
+    width: 130
+---
+sequenceDiagram
+  autonumber
+  participant X as bridge (bob-sase)
+  participant V as bob (vault)
+  participant S as SASE launcher
+  participant W as worker and bob macro
+  X->>S: create open task(bob) bead<br/>external_ref bob:req:digest12
+  X->>V: claim: bind --agent bead-id<br/>no run yet, state claimed
+  X->>S: submit launch from open<br/>feedback carries #35;bob(locator)
+  S->>W: start worker named bead-id
+  W->>V: pre-step bind with run key<br/>must ADOPT the claimed note
+  Note over V: epic 1 rule today: same stem,<br/>different run → new note "-2"
+  W->>V: post-step update<br/>review / review_thin / failed
