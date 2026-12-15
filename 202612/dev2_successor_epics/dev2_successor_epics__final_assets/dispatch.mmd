@@ -1,0 +1,38 @@
+---
+title: "How does the dispatch epic run one #agent request?"
+accTitle: "Dispatch loop runtime flow with epic 1 contract seams"
+accDescr: "A 60-second bridge routine on athena reads settled #agent requests. Unroutable or disallowed tasks get a managed refusal row. Eligible tasks get a task(bob) bead drafted through the Python API, then a guarded vault claim. Over-cap work is held open and degrades to an ordinary triage gate after 24 hours. Under caps, the bridge submits the launch from open status and a worker named after the bead runs. A harvest routine writes the outcome into the agent note, and Bryan still settles the task himself. Dashed boxes mark contract extensions epic 1 does not ship."
+config:
+  flowchart:
+    rankSpacing: 12
+    nodeSpacing: 16
+    wrappingWidth: 240
+---
+flowchart TD
+  REQ["`**1 · Read settled #agent requests**<br/>athena routine, every 60 s`"]
+  Q1{{"`**Routed, allowed, settled?**`"}}
+  REF["`**Refusal row on task**<br/>new bob agents refuse verb`"]
+  DRAFT["`**2 · Draft task(bob) bead**<br/>Python API, bob:req:digest12`"]
+  CLAIM["`**3 · Claim Bob task**<br/>bind: claimed, origin dispatch`"]
+  Q2{{"`**Under caps?**`"}}
+  HOLD["`**Hold bead open**<br/>24 h, then TaskTriage gate`"]
+  RUN["`**4 · Launch from open**<br/>worker named after bead`"]
+  HARV["`**5 · Harvest into agent note**<br/>bind adopts claimed note`"]
+  BRYAN["`**Bryan reviews, settles [x]**<br/>never auto-checked`"]
+  REQ --> Q1
+  Q1 -->|"no"| REF
+  Q1 -->|"yes"| DRAFT
+  DRAFT --> CLAIM
+  CLAIM --> Q2
+  Q2 -.->|"no"| HOLD
+  Q2 ==>|"yes"| RUN
+  RUN --> HARV
+  HARV --> BRYAN
+  classDef focus fill:#E8F1FB,stroke:#3B78C2,stroke-width:1.5px,color:#0F2E52
+  classDef decision fill:#FFF7E6,stroke:#C77C02,stroke-width:1.5px,color:#4A3000
+  classDef risk fill:#FDECEC,stroke:#C0392B,stroke-width:1.5px,color:#5F1414
+  classDef proposed stroke-dasharray:5 3
+  class REQ,DRAFT,RUN,HARV,BRYAN focus
+  class Q1,Q2 decision
+  class REF,CLAIM,HOLD risk
+  class REF,CLAIM,HOLD proposed

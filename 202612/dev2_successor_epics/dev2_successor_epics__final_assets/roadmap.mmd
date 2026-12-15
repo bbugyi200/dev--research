@@ -1,0 +1,34 @@
+---
+title: "What comes after beads-2 (soon dev-2)?"
+accTitle: "Bob to SASE loop epics after beads-2"
+accDescr: "Epic 1, beads-2, is in progress with two of ten phases closed. Five readiness gates stand between it and loop epic 2, the #agent dispatch loop, which has no plan or bead yet and will likely mint as dev-3. Enforcement, the real work mix, and optional delight follow one at a time. beads-1, which makes the dev repos public, runs in parallel and feeds the routing and privacy gate."
+config:
+  flowchart:
+    rankSpacing: 18
+    nodeSpacing: 18
+    wrappingWidth: 300
+---
+flowchart TD
+  B1["`**beads-1 / dev-1 — parallel**<br/>Make dev repos public`"]
+  E1["`**Epic 1 · beads-2 / dev-2 — now**<br/>Named agents on Bob tasks<br/>2 of 10 phases closed`"]
+  G{{"`**Five readiness gates green?**`"}}
+  E2["`**Loop epic 2 — next, likely dev-3**<br/>#agent dispatch loop<br/>no plan, no bead yet`"]
+  E3["`**Loop epic 3 · enforcement**<br/>launch: auto, return contract, Agent Card`"]
+  E4["`**Loop epic 4 · real mix**<br/>#agent_plan, #agent_research, private areas`"]
+  E5["`**Loop epic 5 · delight — optional**<br/>gate answers, status bar, goals`"]
+  E1 -->|"lands, then live pilot"| G
+  B1 -.->|"flips dev store public"| G
+  G ==>|"yes: plan one epic"| E2
+  E2 -->|"lands"| E3
+  E3 -->|"lands"| E4
+  E4 -.->|"optional"| E5
+  classDef focus fill:#E8F1FB,stroke:#3B78C2,stroke-width:1.5px,color:#0F2E52
+  classDef decision fill:#FFF7E6,stroke:#C77C02,stroke-width:1.5px,color:#4A3000
+  classDef muted fill:#F3F4F6,stroke:#6B7280,stroke-width:1.5px,color:#1F2937
+  classDef proposed stroke-dasharray:5 3
+  class E1 focus
+  class E2 focus
+  class E2 proposed
+  class G decision
+  class B1,E3,E4,E5 muted
+  class E3,E4,E5 proposed
