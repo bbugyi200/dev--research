@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="617" viewBox="0 0 820 617" font-family='system-ui, -apple-system, "Segoe UI", "DejaVu Sans", sans-serif' role="img" aria-labelledby="t d">
+<title id="t">When you click the weekly reset changes how your week ends</title>
+<desc id="d">Three projections of weekly usage from Saturday Dec 12 7 PM to Saturday Dec 19 7 PM at the average pace so far (67% in 2.7 days). Doing nothing hits 100% Wednesday about 9 PM and stays capped about 70 hours. Clicking now refills to 0% but hits 100% Saturday about 3 PM. Clicking about 11 PM tonight ends the week near 94% and is never capped.</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="58" y="34" font-size="19" font-weight="650" fill="#191919">Click it tonight, as late as you can before 11:59 PM EST</text>
+<text x="58" y="57" font-size="13" fill="#666666">Weekly usage, Sat Dec 12 7 PM to Sat Dec 19 7 PM (EST). Projected at your average pace so far:</text>
+<text x="58" y="75" font-size="13" fill="#666666">67% used by Tue 12:54 PM, about 24% per day. Real days vary; the ordering of the three outcomes does not.</text>
+<text x="58" y="128" font-size="14" font-weight="650" fill="#191919">A. Do nothing: the reset expires unused</text>
+<text x="790" y="128" font-size="13" text-anchor="end" fill="#666666">Hits 100% Wed ≈9 PM, then locked out ≈70 h</text>
+<line x1="79.8" x2="79.8" y1="138" y2="242" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="184.4" x2="184.4" y1="138" y2="242" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="288.9" x2="288.9" y1="138" y2="242" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="393.5" x2="393.5" y1="138" y2="242" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="498.1" x2="498.1" y1="138" y2="242" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="602.6" x2="602.6" y1="138" y2="242" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="707.2" x2="707.2" y1="138" y2="242" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="58" x2="790" y1="190.0" y2="190.0" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="58" x2="790" y1="242.0" y2="242.0" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="58" x2="790" y1="138.0" y2="138.0" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="50" y="246.0" font-size="11.5" text-anchor="end" fill="#666666">0%</text>
+<text x="50" y="194.0" font-size="11.5" text-anchor="end" fill="#666666">50%</text>
+<text x="50" y="142.0" font-size="11.5" text-anchor="end" fill="#666666">100%</text>
+<line x1="393.4" x2="393.4" y1="136" y2="242" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="58.0" y1="242.0" x2="345.1" y2="172.3" stroke="#9c9c9c" stroke-width="2" stroke-linecap="round"/>
+<polyline points="345.1,172.3 486.6,138.0" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="486.6" x2="790.0" y1="138.0" y2="138.0" stroke="#dc3c3d" stroke-width="5" stroke-linecap="round"/>
+<text x="638.3" y="157.0" font-size="12" text-anchor="middle" font-weight="600" fill="#191919">locked out</text>
+<circle cx="345.1" cy="172.3" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="335.1" y="166.3" font-size="12" text-anchor="end" fill="#191919">now: 67%</text>
+<text x="162.6" y="210.8" font-size="11.5" text-anchor="middle" fill="#666666">so far</text>
+<text x="399.4" y="208.7" font-size="12" fill="#191919">offer expires</text>
+<text x="399.4" y="223.7" font-size="12" fill="#191919">Tue 11:59 PM</text>
+<text x="64.5" y="153.0" font-size="11.5" fill="#666666">weekly limit</text>
+<text x="58" y="292" font-size="14" font-weight="650" fill="#191919">B. Click now (Tue 1 PM): gives back 67 points</text>
+<text x="790" y="292" font-size="13" text-anchor="end" fill="#666666">Hits 100% Sat ≈3 PM, locked out ≈4 h</text>
+<line x1="79.8" x2="79.8" y1="302" y2="406" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="184.4" x2="184.4" y1="302" y2="406" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="288.9" x2="288.9" y1="302" y2="406" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="393.5" x2="393.5" y1="302" y2="406" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="498.1" x2="498.1" y1="302" y2="406" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="602.6" x2="602.6" y1="302" y2="406" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="707.2" x2="707.2" y1="302" y2="406" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="58" x2="790" y1="354.0" y2="354.0" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="58" x2="790" y1="406.0" y2="406.0" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="58" x2="790" y1="302.0" y2="302.0" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="50" y="410.0" font-size="11.5" text-anchor="end" fill="#666666">0%</text>
+<text x="50" y="358.0" font-size="11.5" text-anchor="end" fill="#666666">50%</text>
+<text x="50" y="306.0" font-size="11.5" text-anchor="end" fill="#666666">100%</text>
+<line x1="393.4" x2="393.4" y1="300" y2="406" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="58.0" y1="406.0" x2="345.1" y2="336.3" stroke="#9c9c9c" stroke-width="2" stroke-linecap="round"/>
+<polyline points="345.1,336.3 345.6,336.2 345.6,406.0 774.1,302.0" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="774.1" x2="790.0" y1="302.0" y2="302.0" stroke="#dc3c3d" stroke-width="5" stroke-linecap="round"/>
+<text x="336.6" y="375.1" font-size="12" text-anchor="end" fill="#191919">click → 0%</text>
+<circle cx="345.1" cy="336.3" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="58" y="456" font-size="14" font-weight="650" fill="#191919">C. Click ≈11 PM tonight: gives back ≈77 points</text>
+<text x="790" y="456" font-size="13" text-anchor="end" fill="#191919" font-weight="650">Never capped; ends the week ≈94%</text>
+<line x1="79.8" x2="79.8" y1="466" y2="570" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="184.4" x2="184.4" y1="466" y2="570" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="288.9" x2="288.9" y1="466" y2="570" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="393.5" x2="393.5" y1="466" y2="570" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="498.1" x2="498.1" y1="466" y2="570" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="602.6" x2="602.6" y1="466" y2="570" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="707.2" x2="707.2" y1="466" y2="570" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="58" x2="790" y1="518.0" y2="518.0" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="58" x2="790" y1="570.0" y2="570.0" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="58" x2="790" y1="466.0" y2="466.0" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="50" y="574.0" font-size="11.5" text-anchor="end" fill="#666666">0%</text>
+<text x="50" y="522.0" font-size="11.5" text-anchor="end" fill="#666666">50%</text>
+<text x="50" y="470.0" font-size="11.5" text-anchor="end" fill="#666666">100%</text>
+<line x1="393.4" x2="393.4" y1="464" y2="570" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="58.0" y1="570.0" x2="345.1" y2="500.3" stroke="#9c9c9c" stroke-width="2" stroke-linecap="round"/>
+<polyline points="345.1,500.3 389.1,489.6 389.1,570.0 790.0,472.7" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="389.1" cy="489.6" r="5" fill="#ffffff" stroke="#257de0" stroke-width="2"/>
+<text x="380.1" y="533.8" font-size="12" text-anchor="end" fill="#191919">click → 0%</text>
+<circle cx="345.1" cy="500.3" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="790.0" cy="472.7" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="132.1" y="587" font-size="11.5" text-anchor="middle" fill="#666666">Sun</text>
+<text x="236.6" y="587" font-size="11.5" text-anchor="middle" fill="#666666">Mon</text>
+<text x="341.2" y="587" font-size="11.5" text-anchor="middle" fill="#666666">Tue</text>
+<text x="445.8" y="587" font-size="11.5" text-anchor="middle" fill="#666666">Wed</text>
+<text x="550.4" y="587" font-size="11.5" text-anchor="middle" fill="#666666">Thu</text>
+<text x="654.9" y="587" font-size="11.5" text-anchor="middle" fill="#666666">Fri</text>
+<text x="58" y="587" font-size="11.5" fill="#666666">Sat 7 PM</text>
+<text x="790" y="587" font-size="11.5" text-anchor="end" fill="#666666">Sat 7 PM reset</text>
+<text x="58" y="609" font-size="11.5" fill="#666666">Gray = assumed even pace to date. Blue = projection. Red = at the weekly limit. Dashed vertical = offer deadline.</text>
+</svg>
