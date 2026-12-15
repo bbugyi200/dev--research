@@ -1,0 +1,36 @@
+---
+title: "Who moves a delegated Bob task through its life?"
+accTitle: "Delegated Bob task lifecycle"
+accDescr: "Bryan requests with the #agent tag. The bridge claims the task and approves the launch. The agent can ask Bryan a question, return with evidence, decline, or fail. Only Bryan accepts, drops, or re-tags for a new generation."
+config:
+  state:
+    nodeSpacing: 24
+    rankSpacing: 30
+---
+stateDiagram-v2
+  direction TB
+  state "Requested: #agent on task" as REQ
+  state "Claimed: agent link, lane [/]" as CLM
+  state "Queued or held, with reason" as Q
+  state "Running" as RUN
+  state "Needs you: gate open" as ASK
+  state "Returned: ready to review" as RET
+  state "Failed or declined" as BAD
+  state "Settled by Bryan" as DONE
+  REQ --> CLM: bridge, after settle
+  CLM --> Q: approved
+  Q --> RUN: runner slot
+  RUN --> ASK: agent asks
+  ASK --> RUN: Bryan answers
+  RUN --> RET: return + evidence
+  RUN --> BAD: crash or decline
+  RET --> DONE: Bryan [x] or [-]
+  BAD --> DONE: Bryan [-]
+  RET --> REQ: Bryan re-tags with feedback
+  BAD --> REQ: Bryan re-tags
+  classDef focus fill:#E8F1FB,stroke:#3B78C2,stroke-width:1.5px,color:#0F2E52
+  classDef outcome fill:#E7F5EC,stroke:#2E7D4F,stroke-width:1.5px,color:#123D24
+  classDef risk fill:#FDECEC,stroke:#C0392B,stroke-width:1.5px,color:#5F1414
+  class REQ,CLM,Q,RUN,ASK focus
+  class RET,DONE outcome
+  class BAD risk

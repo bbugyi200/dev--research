@@ -1,0 +1,26 @@
+---
+title: "What happens between #agent and review?"
+accTitle: "One delegated Bob task, end to end"
+accDescr: "Bryan tags a task. The bob-sase bridge reads the settled request through bob, creates a draft bead, claims the task in one guarded vault write that swaps the tag for the agent link, then approves the bead for launch. SASE runs an agent named after the bead, which must close with a return and evidence. The bridge renders the result into the Bob-owned agent note, and Bryan accepts or re-delegates from Obsidian."
+config:
+  sequence:
+    actorMargin: 16
+    messageMargin: 22
+    diagramMarginX: 4
+    width: 120
+---
+sequenceDiagram
+  autonumber
+  actor B as Bryan
+  participant V as bob (vault)
+  participant X as bridge (bob-sase)
+  participant S as SASE
+  B->>V: add #35;agent
+  X->>V: read settled<br/>requests
+  X->>S: create draft bead<br/>(unique external_ref)
+  X->>V: claim: tag to link,<br/>lane [/], Work Log
+  X->>S: approve launch<br/>(launch: auto)
+  Note over S: agent = bead id,<br/>close needs return<br/>+ evidence,<br/>host completion
+  X->>S: read bead,<br/>agent, gates
+  X->>V: render<br/>agent note
+  B->>V: Agent Card:<br/>[x] or redo
