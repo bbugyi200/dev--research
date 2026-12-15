@@ -1,0 +1,38 @@
+---
+title: "Who writes the vault, the bead, and the launch?"
+accTitle: "Write ownership for Bob SASE delegation"
+accDescr: "Bryan writes the task. bob-cli is the only vault writer. SASE owns beads and launches. bob-plugins only paint. The agent never touches the vault."
+config:
+  flowchart:
+    rankSpacing: 12
+    nodeSpacing: 14
+    wrappingWidth: 200
+---
+flowchart TB
+  subgraph BRYAN["Bryan"]
+    TAG["`**Tag, park, review**<br/>Checkbox stays human`"]
+  end
+  subgraph BOB["bob-cli"]
+    WRITE["`**Vault writes**<br/>Wire, agent note, log`"]
+  end
+  subgraph SASE["SASE"]
+    BEAD["`**Inbox bead**<br/>Work, evidence, close`"]
+    LAUNCH["`**bead work**<br/>Same spawn path`"]
+  end
+  subgraph PLUG["bob-plugins"]
+    PAINT["`**Chip and glyph**<br/>Display only`"]
+  end
+  TAG --> WRITE
+  WRITE --> BEAD
+  BEAD --> LAUNCH
+  WRITE --> PAINT
+  classDef focus fill:#E8F1FB,stroke:#3B78C2,stroke-width:1.5px,color:#0F2E52
+  classDef outcome fill:#E7F5EC,stroke:#2E7D4F,stroke-width:1.5px,color:#123D24
+  classDef muted fill:#F3F4F6,stroke:#6B7280,stroke-width:1.5px,color:#1F2937
+  class TAG,WRITE focus
+  class BEAD,LAUNCH outcome
+  class PAINT muted
+  style BRYAN fill:none,stroke:#3B78C2
+  style BOB fill:none,stroke:#3B78C2
+  style SASE fill:none,stroke:#2E7D4F
+  style PLUG fill:none,stroke:#6B7280

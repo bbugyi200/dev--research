@@ -1,0 +1,38 @@
+---
+title: "How does a Bob task get a named agent?"
+accTitle: "Two paths into one agent wire"
+accDescr: "A parked Bob task gets a named SASE agent either by binding a TUI launch or by dispatching an inbox bead; both paths write the same agent wire, and only Bryan settles the checkbox."
+config:
+  flowchart:
+    rankSpacing: 14
+    nodeSpacing: 16
+    wrappingWidth: 220
+---
+flowchart TD
+  PARK["`**Park in Pending**<br/>Existing ritual`"]
+  WHICH{{"`**How did work start?**`"}}
+  BIND["`**Bind**<br/>Name the running agent`"]
+  TAG["`**Request**<br/>Hash-agent tag or Delegate`"]
+  BEAD["`**Inbox bead**<br/>Then bead work`"]
+  WIRE["`**Agent wire**<br/>Robot-link child`"]
+  CHIP["`**Chip on the line**<br/>Name plus state`"]
+  EVID["`**Evidence on the bead**<br/>Projected to the note`"]
+  REVIEW["`**Bryan reviews**<br/>PENDING walk`"]
+  PARK ==> WHICH
+  WHICH -->|TUI launch| BIND
+  WHICH -->|Obsidian or capture| TAG
+  TAG --> BEAD
+  BIND --> WIRE
+  BEAD --> WIRE
+  WIRE --> CHIP
+  BEAD -.->|close contract| EVID
+  EVID -.-> REVIEW
+  CHIP -.-> REVIEW
+  classDef focus fill:#E8F1FB,stroke:#3B78C2,stroke-width:1.5px,color:#0F2E52
+  classDef decision fill:#FFF7E6,stroke:#C77C02,stroke-width:1.5px,color:#4A3000
+  classDef outcome fill:#E7F5EC,stroke:#2E7D4F,stroke-width:1.5px,color:#123D24
+  classDef muted fill:#F3F4F6,stroke:#6B7280,stroke-width:1.5px,color:#1F2937
+  class PARK,BIND,TAG,BEAD,WIRE focus
+  class WHICH decision
+  class CHIP,REVIEW outcome
+  class EVID muted

@@ -1,0 +1,29 @@
+---
+title: "Who may finish a delegated Bob task?"
+accTitle: "Delegated task lifecycle"
+accDescr: "Bryan parks and settles. Bind or dispatch writes the wire. The agent may ask or close with evidence. The projector publishes review state. Only Bryan checks the box."
+config:
+  state:
+    nodeSpacing: 20
+    rankSpacing: 24
+---
+stateDiagram-v2
+  direction TB
+  state "Parked Pending" as PARK
+  state "Named running" as RUN
+  state "Needs Bryan" as ASK
+  state "Ready to review" as REV
+  state "Settled by Bryan" as DONE
+
+  PARK --> RUN: bind or dispatch
+  RUN --> ASK: agent asks
+  ASK --> RUN: Bryan answers
+  RUN --> REV: evidence plus close
+  REV --> DONE: Bryan checks
+  REV --> PARK: Bryan re-requests
+
+  classDef focus fill:#E8F1FB,stroke:#3B78C2,stroke-width:1.5px,color:#0F2E52
+  classDef outcome fill:#E7F5EC,stroke:#2E7D4F,stroke-width:1.5px,color:#123D24
+  classDef risk fill:#FDECEC,stroke:#C0392B,stroke-width:1.5px,color:#5F1414
+  class PARK,RUN,ASK focus
+  class REV,DONE outcome
