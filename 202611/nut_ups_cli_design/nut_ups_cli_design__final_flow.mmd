@@ -1,0 +1,22 @@
+---
+title: "Can nut apply the preview?"
+config:
+  flowchart:
+    rankSpacing: 24
+    wrappingWidth: 260
+    nodeSpacing: 18
+---
+flowchart TD
+A["`**Preview**<br/>Inspect resources and policy`"] --> B{{"All inputs readable?"}}
+  B -->|No| C["`**Partial plan**<br/>Explain missing evidence`"]
+  B -->|Yes| D["`**Review**<br/>Redacted changes and hash`"]
+  D -->|Approved| E["Recompute the plan"]
+  E --> F{{"Same hash?"}}
+  F -->|No| G["Stop before writing"]
+  F -->|Yes| H["`**Apply changes**<br/>Back up and verify`"]
+  classDef focus fill:#E8F1FB,stroke:#3B78C2,stroke-width:1.5px,color:#0F2E52
+  classDef decision fill:#FFF7E6,stroke:#C77C02,stroke-width:1.5px,color:#4A3000
+  classDef outcome fill:#E7F5EC,stroke:#2E7D4F,stroke-width:1.5px,color:#123D24
+  class A,D,E focus
+  class B,F decision
+  class C,G,H outcome
