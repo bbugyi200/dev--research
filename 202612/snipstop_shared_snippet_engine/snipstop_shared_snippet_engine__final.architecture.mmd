@@ -1,0 +1,45 @@
+---
+title: "How do one snippet catalog and engine serve every host?"
+accTitle: "Snipstop catalog, engine, and host transports"
+accDescr: "One scoped YAML catalog loads into snipstop-core. SASE embeds snipstop-core in process with an optional macro overlay, while the snipstop CLI serves Bob Mac Capture via a warm UTF-16 JSON snapshot, terminals directly, and Neovim via VS Code export."
+config:
+  flowchart:
+    rankSpacing: 28
+    nodeSpacing: 14
+    wrappingWidth: 185
+    subGraphTitleMargin:
+      top: 6
+      bottom: 16
+---
+flowchart TB
+  YAML["`**snippets.yml**<br/>Global + sase scope`"]
+  MACRO["`**Macro snippet: bridge**<br/>SASE read-only base`"]
+
+  subgraph WS["Snipstop workspace (proposed)"]
+    direction TB
+    CORE["`**snipstop-core**<br/>Compose, check, session`"]
+    CLI["`**snipstop CLI**<br/>Manage, expand, export`"]
+    CORE -->|"backs"| CLI
+  end
+
+  SASE["`**SASE + macro LSP**<br/>In-process Tab & panels`"]
+  CAP["`**Bob Mac Capture**<br/>Warm UTF-16 snapshot`"]
+  NVIM["`**Neovim + shell**<br/>VS Code export & CLI`"]
+
+  YAML ==>|"loads"| CORE
+  MACRO -.->|"base layer"| SASE
+  CORE -->|"Cargo + PyO3"| SASE
+  CLI -->|"export JSON"| CAP
+  CLI -.->|"optional export"| NVIM
+
+  classDef focus fill:#E8F1FB,stroke:#3B78C2,stroke-width:1.5px,color:#0F2E52
+  classDef outcome fill:#E7F5EC,stroke:#2E7D4F,stroke-width:1.5px,color:#123D24
+  classDef muted fill:#F3F4F6,stroke:#6B7280,stroke-width:1.5px,color:#1F2937
+  classDef proposed stroke-dasharray:5 3
+
+  class YAML,MACRO muted
+  class CORE,CLI focus
+  class CORE proposed
+  class CLI proposed
+  class SASE,CAP,NVIM outcome
+  style WS fill:none,stroke:#3B78C2,stroke-dasharray:5 3
