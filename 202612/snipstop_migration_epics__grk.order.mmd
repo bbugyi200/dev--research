@@ -1,0 +1,49 @@
+---
+title: "What has to finish before Tab uses the shared catalog?"
+accTitle: "Snipstop migration phase order"
+accDescr: "The in-progress v0.1.0 epic feeds a contract check. The engine child then unlocks the SASE catalog gate and, in parallel, the Capture child. Capture goes live only after both. Public links and Neovim are small side phases."
+config:
+  flowchart:
+    rankSpacing: 20
+    nodeSpacing: 14
+    wrappingWidth: 168
+---
+flowchart TB
+  PRE["`**v0.1.0**<br/>already running`"]
+  CONTRACT["`**Contract**<br/>small check`"]
+  LINKS["`**Public links**<br/>small side phase`"]
+  ENGINE["`**Engine child**<br/>xlarge epic`"]
+  CATALOG["`**Catalog gate**<br/>SASE Tab switches`"]
+  NVIM["`**Neovim**<br/>small, after catalog`"]
+  CAP["`**Capture child**<br/>xlarge epic`"]
+  CLIVE["`**Capture live**<br/>Mac Tab switches`"]
+
+  PRE ==>|"tag or SHA"| CONTRACT
+  CONTRACT -->|"docs exist"| LINKS
+  CONTRACT -->|"schema frozen"| ENGINE
+  ENGINE ==>|"reader proved"| CATALOG
+  ENGINE -->|"vectors stable"| CAP
+  CATALOG -->|"file moved"| NVIM
+  CATALOG -->|"catalog present"| CLIVE
+  CAP -->|"code landed"| CLIVE
+
+  classDef focus fill:#E8F1FB,stroke:#3B78C2,stroke-width:1.5px,color:#0F2E52
+  classDef outcome fill:#E7F5EC,stroke:#2E7D4F,stroke-width:1.5px,color:#123D24
+  classDef muted fill:#F3F4F6,stroke:#6B7280,stroke-width:1.5px,color:#1F2937
+  classDef proposed stroke-dasharray:5 3
+
+  class ENGINE focus
+  class ENGINE proposed
+  class CAP focus
+  class CAP proposed
+  class CATALOG outcome
+  class CATALOG proposed
+  class CLIVE outcome
+  class CLIVE proposed
+  class PRE muted
+  class CONTRACT muted
+  class CONTRACT proposed
+  class LINKS muted
+  class LINKS proposed
+  class NVIM muted
+  class NVIM proposed
