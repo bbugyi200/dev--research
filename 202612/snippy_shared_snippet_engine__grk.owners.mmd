@@ -1,0 +1,46 @@
+---
+title: "Who owns a snippet after the split?"
+accTitle: "Snippet ownership after extracting snippy"
+accDescr: "Snippy owns the user file and the engine. SASE may add a macro overlay. Each host supplies a project value and presents Tab."
+config:
+  flowchart:
+    rankSpacing: 22
+    nodeSpacing: 16
+    wrappingWidth: 200
+---
+flowchart TB
+  subgraph CORE["Snippy"]
+    direction TB
+    FILE["`**User file**<br/>triggers and templates`"]
+    ENG["`**Engine**<br/>match, compose, tabstops`"]
+    CLI["`**Command**<br/>list, show, check`"]
+  end
+  subgraph SASEH["SASE"]
+    direction TB
+    MACRO["`**Macro layer**<br/>optional overlay`"]
+    VAR1["`**Project value**<br/>from the prompt`"]
+    TAB1["`**Prompt Tab**`"]
+  end
+  subgraph CAPH["Capture"]
+    direction TB
+    ESC["`**Edge markers**<br/>filed as prose`"]
+    VAR2["`**Project value**<br/>from the route`"]
+    TAB2["`**Capture Tab**`"]
+  end
+  FILE ==> ENG
+  CLI --> FILE
+  MACRO -.-> ENG
+  ENG --> TAB1
+  ENG --> TAB2
+  VAR1 --> TAB1
+  VAR2 --> TAB2
+  ESC --> TAB2
+  classDef focus fill:#E8F1FB,stroke:#3B78C2,stroke-width:1.5px,color:#0F2E52
+  classDef outcome fill:#E7F5EC,stroke:#2E7D4F,stroke-width:1.5px,color:#123D24
+  classDef muted fill:#F3F4F6,stroke:#6B7280,stroke-width:1.5px,color:#1F2937
+  class FILE,ENG,CLI focus
+  class TAB1,TAB2 outcome
+  class MACRO,VAR1,VAR2,ESC muted
+  style CORE fill:none,stroke:#3B78C2
+  style SASEH fill:none,stroke:#2E7D4F
+  style CAPH fill:none,stroke:#6B7280
