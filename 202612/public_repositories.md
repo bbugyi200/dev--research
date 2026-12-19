@@ -43,6 +43,12 @@ for the implemented behavior.
 | [A background usage probe can look like an active session](../202612/usage_probe_scope.md)                                         | When a command-line client appears periodically, first identify whether an observer launched it to collect usage data.                                      |
 | [Editor updates and a running language server](../202611/editor_language_server_updates.md)                                        | An editor can keep using the previous language server after a plugin installs a replacement.                                                                |
 
+## [bbugyi200/snipstop](https://github.com/bbugyi200/snipstop)
+
+| Research                                                                                                                            | What it covers                                                                                                                                                    |
+| ----------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [One composable snippet engine across editors and the terminal](../202612/snipstop_shared_snippet_engine/snipstop_public_design.md) | Separate authoring scopes from host profiles, pin UTF-16 tabstop offsets and session traces in shared golden vectors, and export single-visit VS Code snippets.   |
+
 ## Earlier filenames
 
 Two keyboard-overlay studies circulated under a second filename. Both names lead to
