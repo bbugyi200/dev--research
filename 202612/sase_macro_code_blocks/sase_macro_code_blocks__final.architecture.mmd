@@ -1,0 +1,45 @@
+---
+title: "Which layer owns Bob syntax versus SASE semantics?"
+accTitle: "Ownership boundary across Bob, desktop editors, and SASE"
+accDescr: "bob-cli owns vault Markdown, container-aware fence spans, capture grammar, and agent write guards without SASE imports. Desktop editors project only the dedented sase payload to a resident sase lsp process, while sase-bob and sase compile settled requests through sase-core."
+config:
+  flowchart:
+    rankSpacing: 30
+    nodeSpacing: 18
+    wrappingWidth: 200
+    subGraphTitleMargin:
+      top: 8
+      bottom: 16
+---
+flowchart TB
+  VAULT["`**Vault task block**<br/>Zone 3 fence + tag`"]
+  CLI["`**bob-cli**<br/>Zero SASE imports`"]
+
+  subgraph EDIT["Desktop editors (proposed LSP peers)"]
+    direction LR
+    OBS["`**Obsidian bob-sase**<br/>Virtual doc per fence`"]
+    CAP["`**Bob Mac Capture**<br/>Bob span + peer LSP`"]
+  end
+
+  CORE["`**sase-core & sase lsp**<br/>Tokens & block analyze`"]
+  BRIDGE["`**sase-bob & bead work**<br/>Exposure & compile`"]
+
+  VAULT -->|"reads & writes"| CLI
+  VAULT -->|"fence body"| OBS
+  CLI -->|"payload span"| CAP
+  CLI -->|"sase_block JSON"| BRIDGE
+  OBS -.->|"stdio LSP"| CORE
+  CAP -.->|"stdio LSP"| CORE
+  CORE ==>|"analyzes"| BRIDGE
+
+  classDef focus fill:#E8F1FB,stroke:#3B78C2,stroke-width:1.5px,color:#0F2E52
+  classDef outcome fill:#E7F5EC,stroke:#2E7D4F,stroke-width:1.5px,color:#123D24
+  classDef muted fill:#F3F4F6,stroke:#6B7280,stroke-width:1.5px,color:#1F2937
+  classDef proposed stroke-dasharray:5 3
+
+  class VAULT,CLI muted
+  class OBS,CAP focus
+  class CORE,BRIDGE outcome
+  class OBS proposed
+  class CAP proposed
+  style EDIT fill:none,stroke:#3B78C2,stroke-dasharray:5 3

@@ -1,0 +1,45 @@
+---
+title: "How does a task's sase block compile and dispatch?"
+accTitle: "SASE block dispatch and compilation pipeline"
+accDescr: "Only tasks carrying #agent enter intake. Static analysis resolves any +project override before fail-closed exposure and syntax checks, drafts the bob bead, strips #agent while keeping the sase block, and compiles modifier blocks, declared task_dispatch swarms, or explicit work macros with bead_id."
+config:
+  layout: dagre
+  flowchart:
+    rankSpacing: 28
+    nodeSpacing: 14
+    wrappingWidth: 240
+---
+flowchart TD
+  QTAG{{"`**Armed with #agent?**`"}}
+  DRAFT["`**Inert draft**<br/>LSP assist, no bead`"]
+  ANALYZE["`**Analyze & route**<br/>+project override or note`"]
+  QSAFE{{"`**Checks pass?**`"}}
+  REFUSE["`**Refusal row**<br/>Hold task, no bead`"]
+  CLAIM["`**Draft bead & claim**<br/>Strip tag, keep block`"]
+  QSHAPE{{"`**Block shape?**`"}}
+  DIRECT["`**Modifiers or empty**<br/>Wrap work_task macro`"]
+  SWARM["`**Declared swarm**<br/>Bind brief + bead_id`"]
+  EXPLICIT["`**Explicit work macro**<br/>Render with bead_id`"]
+
+  QTAG -->|"No"| DRAFT
+  QTAG -->|"Yes"| ANALYZE
+  ANALYZE --> QSAFE
+  QSAFE -->|"No"| REFUSE
+  QSAFE ==>|"Yes"| CLAIM
+  CLAIM --> QSHAPE
+  QSHAPE -.->|"modifiers"| DIRECT
+  QSHAPE -.->|"task_dispatch"| SWARM
+  QSHAPE -.->|"work_task_bead"| EXPLICIT
+
+  classDef decision fill:#FFF7E6,stroke:#C77C02,stroke-width:1.5px,color:#4A3000
+  classDef outcome fill:#E7F5EC,stroke:#2E7D4F,stroke-width:1.5px,color:#123D24
+  classDef risk fill:#FDECEC,stroke:#C0392B,stroke-width:1.5px,color:#5F1414
+  classDef proposed stroke-dasharray:5 3
+
+  class QTAG,QSAFE,QSHAPE decision
+  class DRAFT,ANALYZE,CLAIM,DIRECT,SWARM,EXPLICIT outcome
+  class REFUSE risk
+  class ANALYZE proposed
+  class DIRECT proposed
+  class SWARM proposed
+  class EXPLICIT proposed
