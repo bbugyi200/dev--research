@@ -140,4 +140,4 @@ For clients without local SASE, the first release should leave the text intact a
 
 Ship a read-only, per-note evidence resolver in `sase-bob` backed by SASE's existing hosted links, with **Bob SASE** adding **Open current file** beside research and plan bullets in both Obsidian views. Keep the original reference as the durable fallback. Start with the direct-run fixture, including a machine that lacks the dispatch ledger. Add verified snapshot access next if reviewers need exact historical bytes. This solves the highlighted case without changing Bob's note format, the Agent Card's trust rules or how agents submit evidence.
 
-[All topics](public_repositories.md)
+[All topics](../public_repositories.md)
