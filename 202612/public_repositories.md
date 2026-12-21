@@ -49,6 +49,18 @@ for the implemented behavior.
 | ----------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [One composable snippet engine across editors and the terminal](../202612/snipstop_shared_snippet_engine/snipstop_public_design.md) | Separate authoring scopes from host profiles, pin UTF-16 tabstop offsets and session traces in shared golden vectors, and export single-visit VS Code snippets.   |
 
+## [bobs-org/bob-cli](https://github.com/bobs-org/bob-cli)
+
+| Research | What it covers |
+| -------- | -------------- |
+| [Host-resolved evidence links](../202612/agent_evidence_link_resolution/agent_evidence_link_resolution.md) | Resolve agent evidence against hosted repositories and store verified, pinned links as renderer-owned suffixes in Bob notes. |
+
+## [bobs-org/sase-bob](https://github.com/bobs-org/sase-bob)
+
+| Research | What it covers |
+| -------- | -------------- |
+| [Host-resolved evidence links](../202612/agent_evidence_link_resolution/agent_evidence_link_resolution.md) | Enrich agent evidence during harvest and repair existing links with a dry-run-first relink command. |
+
 ## Earlier filenames
 
 Two keyboard-overlay studies circulated under a second filename. Both names lead to
