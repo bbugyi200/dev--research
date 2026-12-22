@@ -109,7 +109,7 @@ To get an implementation plan after research, put `plan=true` in the call.
 | `%m:@large` or `%m:opus` | Choose one model alias or model. Skip `%m` if a macro already chooses the model. |
 | `%e:high` | Set reasoning effort for a model that supports it. |
 | `%q:2` | Set a queue capacity budget of 2. Use `%q(2, p=1)` to set priority too. |
-| `%dispatch:<alias>` | Substitute an enrolled remote alias. Omit `%queue`, `%wait` and active `%hold` on remote launches. |
+| ` ```sase @<machine> ` | Run on a configured machine by naming it on the opening fence. In Capture, write `%sase:<machine>`. A `%dispatch` line in the recipe is refused. |
 | `{{ bead_id }}` | Insert the SASE work item ID, e.g. `demo-k3`, at launch. |
 
 <details>
@@ -196,9 +196,9 @@ Submitting that empty tail fails.
 bob capture --dry-run -f json '@work+preview %sase:'
 ```
 
-**Mac Capture.** Let `@work+preview` resolve, then type a space and `%sase:`.
-Press `⇧⌘E` or `Tab` at the empty tail to load the saved recipe. Use `⇧Return`
-in a nonempty tail to convert it to a fence. Review the diff before submitting.
+**Mac Capture.** Let `@work+preview` resolve, then press `⇧⌘E` to load the saved
+recipe. After an empty `%sase:`, `Tab` loads it too. Use `⇧Return` in a nonempty
+tail to convert it to a fence. Review the diff before submitting.
 
 ## When does it run?
 
@@ -288,7 +288,7 @@ command for a code. To see all refusals on tagged tasks, run
 | `competing_workers`, `sase_block_competing_workers`, `sase_block_multiple_swarms` | Keep one worker or one swarm. |
 | `planner_with_dispatch_macro`, `sase_block_invalid_composition` | Remove any separate planner or worker from a swarm recipe. To plan, use `#research_swarm(plan=true)`. |
 | `sase_block_unresolved_controls` | Use literal values for launch settings, such as `plan=true`. |
-| `legacy_tag_with_sase_block` | Replace `#agent_plan` or `#agent_research` with `#agent` and put `#plan` or `#research_swarm` in the block. |
+| `retired_agent_tag` | Replace `#agent_plan` or `#agent_research` with `#agent` and put `#plan` or `#research_swarm` in the block. Neither old tag runs, with or without a block. |
 
 `sase_block_analyzer_unavailable` means dispatch is waiting for a compatible SASE
 installation. Upgrade SASE and check `sase bob doctor`. This can happen without a
@@ -308,14 +308,14 @@ To run the edited recipe **after a claim**, keep the 🤖 link.
 **Request changes** (redo) is available only for `review`, `review_thin`, `failed`
 or `declined` runs. Each new redo uses the recipe saved when SASE reserves it.
 
-## Rollout on 2026-12-21
+## Rollout on 2026-12-22
 
 | Surface | Status |
 | --- | --- |
-| Bob CLI, SASE, research swarm and dispatch | ✅ Landed. Recipe capture needs grammar 52 and dispatch needs Bob requests schema 2 for blocks. |
+| Bob CLI, SASE, research swarm and dispatch | ✅ Landed. Recipe capture needs grammar 52 or later. Dispatch needs Bob requests schema 3. |
 | Obsidian | ✅ Recipe cards, Delegate, the `#agent` indicator and snippets deployed. |
-| Bob Mac Capture | 🟡 Editing and diff preview landed. The `⇧⌘E` hint can appear too early on a bare target. Type a space and `%sase:` first. |
-| Legacy tags | 🟡 Migration and retirement are in progress. The old tags still work alone when their modes are enabled. |
+| Bob Mac Capture | ✅ Editing, `⇧⌘E` from a bare target and diff preview landed. Install a build that includes them. |
+| Old tags | ✅ Retired. Capture and dispatch refuse `#agent_plan` and `#agent_research` and name the replacement recipe. |
 
 ## Sources
 
@@ -334,13 +334,15 @@ or `declined` runs. Each new redo uses the recipe saved when SASE reserves it.
 - **Research** · [Swarm options and defaults](https://github.com/sase-org/sase-research-artifacts/blob/6d1b34cef48a53d95a0b25e1ee0e8e187fa92a0f/src/sase_research_artifacts/xprompts/research_swarm.md)
 - **sase-bob** · [Block checks](https://github.com/bobs-org/bob-sase/blob/490f3ba8d5c2a87dab4e6216b08cad7bcd2ec6bb/docs/dispatch.md#sase_block-dispatch) ·
   [Preview and refusals](https://github.com/bobs-org/bob-sase/blob/490f3ba8d5c2a87dab4e6216b08cad7bcd2ec6bb/docs/commands.md#refusals) ·
-  [Card actions](https://github.com/bobs-org/bob-sase/blob/490f3ba8d5c2a87dab4e6216b08cad7bcd2ec6bb/docs/dispatch.md#card-reactions)
+  [Card actions](https://github.com/bobs-org/bob-sase/blob/490f3ba8d5c2a87dab4e6216b08cad7bcd2ec6bb/docs/dispatch.md#card-reactions) ·
+  [Retired tags and requests schema](https://github.com/bobs-org/sase-bob/blob/82414522a83cd3dde803c149efb0446ee3281477/docs/dispatch.md#sase_block-dispatch)
 - **Obsidian** · [Bob SASE](https://github.com/bobs-org/bob-plugins/blob/b524bc36def6b0f678508be6ffafba87cb0315ec/docs/bob-sase.md) ·
   [Delegate](https://github.com/bobs-org/bob-plugins/blob/b524bc36def6b0f678508be6ffafba87cb0315ec/docs/task-card.md#delegate) ·
   [Snippets](https://github.com/bobs-org/bob-plugins/blob/b524bc36def6b0f678508be6ffafba87cb0315ec/docs/bob-snippets.md#task-recipes) ·
   [Agent card](https://github.com/bobs-org/bob-plugins/blob/b524bc36def6b0f678508be6ffafba87cb0315ec/docs/agent-chips.md)
 - **Mac Capture** · [Recipes](https://github.com/bobs-org/bob-mac-capture/blob/28d9bff1317a8b09c9ed4a6133dc3bf806891dbd/docs/sase-recipes.md) ·
-  [Keyboard shortcuts](https://github.com/bobs-org/bob-mac-capture/blob/28d9bff1317a8b09c9ed4a6133dc3bf806891dbd/docs/keyboard.md)
+  [Keyboard shortcuts](https://github.com/bobs-org/bob-mac-capture/blob/28d9bff1317a8b09c9ed4a6133dc3bf806891dbd/docs/keyboard.md) ·
+  [Loading a saved recipe](https://github.com/bobs-org/bob-mac-capture/blob/e706c6413f9e9c1cabb1fed6b949bbc435b8cce8/docs/sase-recipes.md)
 
 [Design background](sase_macro_code_blocks/sase_macro_code_blocks.md)
 
@@ -354,3 +356,4 @@ or `declined` runs. Each new redo uses the recipe saved when SASE reserves it.
 | 2026-12-21 | Codex (gpt-6.3-astra) | Corrected Delegate prerequisites and shortcuts, distinguished editing from arming, and clarified stale badges, completion, Capture clearing and Mac preload so edits have predictable results. |
 | 2026-12-21 | Codex (gpt-6.3-astra) | Added dispatch timing and redrew the lifecycle to show reservation, automatic launch and individual confirmation. Updated Mermaid, PNG, SVG and caption measurements together. |
 | 2026-12-21 | Codex (gpt-6.3-astra) | Matched fixes to preview codes, separated setup holds from refusals and corrected Drop, re-tag and redo advice because a held request is still live. Marked migration in progress and linked the reviewed revisions. |
+| 2026-12-22 | Claude (Opus 5.6) | Marked the old tags retired, replaced their refusal code, corrected the Mac preload steps and updated the rollout table to the landed schema versions. Replaced `%dispatch` with the machine name on the fence. |
