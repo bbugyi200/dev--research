@@ -391,8 +391,8 @@ this risk by inspection and have yet to reproduce it in a running system.
   repository's unit and documentation checks. Review card and sheet
   screenshots with synthetic content before deployment.
 
-Related reading includes [host-resolved evidence links](agent_evidence_link_resolution/agent_evidence_link_resolution.md)
-and [All topics](public_repositories.md).
+Related reading includes [host-resolved evidence links](../agent_evidence_link_resolution/agent_evidence_link_resolution.md)
+and [All topics](../public_repositories.md).
 
 ## Recommended solution
 
