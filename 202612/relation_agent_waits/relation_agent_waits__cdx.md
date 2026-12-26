@@ -206,4 +206,4 @@ Relevant Bob decisions include `decisions:machine-owns-agent-request`, `decision
 
 Keep **one relation with two independent uses**. Enable `starts after` as both a human successor offer and an agent wait. Claim the source once, show the wait on both tasks, and release the entire source launch only when every selected target generation has delivered successfully. The decisive acceptance test is simple. Close the API bead while its lander is still finishing. The client must remain visibly queued. Settle that lander successfully and the client can start, even if nobody has reviewed the API yet.
 
-[All topics](public_repositories.md)
+[All topics](../public_repositories.md)
