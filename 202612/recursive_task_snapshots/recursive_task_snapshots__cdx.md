@@ -300,6 +300,6 @@ turning a reference into another assignment.
 
 ---
 
-[Bob CLI studies](public_repositories.md#bobs-orgbob-cli) ·
-[sase-bob studies](public_repositories.md#bobs-orgsase-bob) ·
-[All topics](public_repositories.md)
+[Bob CLI studies](../public_repositories.md#bobs-orgbob-cli) ·
+[sase-bob studies](../public_repositories.md#bobs-orgsase-bob) ·
+[All topics](../public_repositories.md)
