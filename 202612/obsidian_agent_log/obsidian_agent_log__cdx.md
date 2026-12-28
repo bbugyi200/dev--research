@@ -214,7 +214,7 @@ The requested term belongs in **bob-cli's glossary**, beside SASE Block and Work
 
 Keep the implementation aligned with Bob's `decisions:task-owned-sase-blocks`, `decisions:task-block-anatomy`, `decisions:task-log-entries-are-stamped-at-write`, `decisions:task-card-agent-stage`, `decisions:task-text-stays-live-on-its-bead`, `decisions:machine-owns-agent-request`, `decisions:servers-queue-note-writes`, `decisions:queued-claims-land-on-edited-tasks` and `decisions:sync-merges-task-blocks`. Review the wait change against `decisions:agents-wait-on-their-tag`. SASE's `decisions:canceled-bead-stops-agents` and `decisions:run-links-to-its-bead` govern stop scope and named targets.
 
-Related reading · [Bob’s task anatomy](https://github.com/bobs-org/bob-cli/blob/b2cb57cf74f217ea71aa415d0fffd62f1059b614/docs/task-anatomy.md) · [Dispatch lifecycle](https://github.com/bobs-org/sase-bob/blob/a6e5caa68afd8903187c70b8ac9383aa03b13ceb/docs/dispatch.md) · [All topics](public_repositories.md)
+Related reading · [Bob’s task anatomy](https://github.com/bobs-org/bob-cli/blob/b2cb57cf74f217ea71aa415d0fffd62f1059b614/docs/task-anatomy.md) · [Dispatch lifecycle](https://github.com/bobs-org/sase-bob/blob/a6e5caa68afd8903187c70b8ac9383aa03b13ceb/docs/dispatch.md) · [All topics](../public_repositories.md)
 
 ## Recommended solution
 
