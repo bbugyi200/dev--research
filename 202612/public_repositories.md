@@ -60,6 +60,7 @@ for the implemented behavior.
 | Research | What it covers |
 | -------- | -------------- |
 | [Host-resolved evidence links](../202612/agent_evidence_link_resolution/agent_evidence_link_resolution.md) | Enrich agent evidence during harvest and repair existing links with a dry-run-first relink command. |
+| [Copies of linked tasks](recursive_task_snapshots/recursive_task_snapshots__final.md) | Why a copy follows outgoing links, stops at beads, and keeps further tasks in the same file. |
 
 ## Earlier filenames
 
