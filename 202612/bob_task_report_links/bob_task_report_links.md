@@ -1,5 +1,7 @@
 # Show a Bob task's research reports on its bead
 
+[bobs-org/sase-bob](https://github.com/bobs-org/sase-bob/blob/main/src/bob_sase/linked_reports.py) · 2026-12 · Public research edition
+
 > **Research query:** What is the best way to automatically link research reports to `bob` task beads when the
 > corresponding Obsidian task references a ref task with a known report in any project's research sidecar repo, so that
 > the feature is intuitive, reliable, and beautiful? Is this a good idea in general, or would you take a different
@@ -372,8 +374,6 @@ I checked each disagreement against the live vault, the code, and the commands.
   from any project's research repository? Is it a good idea, what would you change, and what is the best way to build
   it?
 
-[Linked Tasks renderer](https://github.com/bobs-org/sase-bob/blob/07078404f94ddef0f39b9d679a0c6d37b395adb3/src/bob_sase/linked_section.py) · 2026-12 · Design proposal
-
 ## Recommended solution
 
 **Build it in this order. Each step is useful without the next.**
@@ -388,3 +388,13 @@ I checked each disagreement against the live vault, the code, and the commands.
 **Then stop, and look again after a month.** Compare the reports shown with the audited reads of them. If agents open
 fewer than one in four, remove the rows and keep the reader. Consider `research:<project>@<path>` or stored links only
 if cross-project reports turn out to be common.
+
+## Related studies
+
+- [Lead synthesis](bob_task_report_links__final.md) and researcher studies:
+  [cdx](bob_task_report_links__cdx.md), [cld](bob_task_report_links__cld.md),
+  [gem](bob_task_report_links__gem.md), and [grk](bob_task_report_links__grk.md).
+- [Copies of linked tasks](../recursive_task_snapshots/recursive_task_snapshots__final.md):
+  how linked task copies follow outgoing links and stop at beads and research reports.
+
+[sase-bob studies](../public_repositories.md#bobs-orgsase-bob) · [All topics](../public_repositories.md)

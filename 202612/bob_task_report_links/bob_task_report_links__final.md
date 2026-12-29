@@ -235,3 +235,5 @@ Privacy, a renamed repository, and the same path in two projects need made-up te
 **Then stop, and look again after a month.** Compare the reports shown with the audited reads of them. If agents open
 fewer than one in four, remove the rows and keep the reader. Consider `research:<project>@<path>` or stored links only if
 cross-project reports turn out to be common.
+
+[sase-bob studies](../public_repositories.md#bobs-orgsase-bob) · [All topics](../public_repositories.md)
