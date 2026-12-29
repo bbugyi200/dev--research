@@ -30,7 +30,7 @@ The idea goes bad if "re-claim" means any of these:
 - Killing the previous agent, or sending it an abort, as a side effect of asking someone else. A live worker can be mid-return. Drop already leaves a live worker running. `sase bead work` already refuses to launch when the owner is still alive.
 - Minting a new bead the way redo does. The plan, the tale frontmatter, and `parent_bead` on a child epic all name the original bead. A second bead makes the plan close the wrong object, and the ledger cannot hold two rows with one `bead_id` (`bead_id TEXT UNIQUE` in `sase-bob/src/bob_sase/ledger/schema.py`).
 
-A related study, [Keep the card calm while the epic is still alive](agent_card_restart_resilience__grk.md), draws the line this proposal starts from. While an epic is still retrying, harvest should not say the run is over. Once the card is honestly failed, the run is over, the note stays terminal, and a later ask is a new run.
+A related study, [Keep the card calm while the epic is still alive](../agent_card_restart_resilience__grk.md), draws the line this proposal starts from. While an epic is still retrying, harvest should not say the run is over. Once the card is honestly failed, the run is over, the note stays terminal, and a later ask is a new run.
 
 `decisions:run-links-to-its-bead` is a neighboring rule, not this one. It says a run that works on some other existing bead gets its own bead and a `works_on` link, and that two runs must not block one bead at the same time. Resume is sequential ownership of the bob tracking bead. It should not nest a child under that bead, and it should not add a second `works_on`.
 

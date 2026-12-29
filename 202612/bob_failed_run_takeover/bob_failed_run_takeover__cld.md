@@ -150,7 +150,7 @@ In the prototype, a takeover before the card failed went Running, then Review, w
 
 **This must ship before step 3.** Run again on a Failed card [cancels the bead](https://github.com/bobs-org/sase-bob/blob/1050fb8d0b23e97f88c98a117a1f08710ec3ff01/src/bob_sase/logged_runs.py#L72), and SASE then stops every agent launched for it. Once replacements are tied to the bead, a wrongly Failed card would offer a button that stops the live one.
 
-An earlier study of [cards that stay Failed after a phase retry](bob_agent_status_after_phase_retries__cdx.md) needs the same repair. Build it once.
+An earlier study of [cards that stay Failed after a phase retry](../bob_agent_status_after_phase_retries__cdx.md) needs the same repair. Build it once.
 
 ### 3. Claim at launch (`sase`, medium)
 
@@ -198,6 +198,6 @@ Code read at `sase` `6806c5d59e`, `sase-bob` `1050fb8d0b`, `bob-cli` `78fd7e28da
 
 ## Related
 
-- [When a phase restarts, the task should still tell the truth](bob_agent_status_after_phase_retries__cdx.md)
-- [The Bob and SASE agent loop](bob_sase_agent_loop/bob_sase_agent_loop.md)
-- [All topics](public_repositories.md)
+- [When a phase restarts, the task should still tell the truth](../bob_agent_status_after_phase_retries__cdx.md)
+- [The Bob and SASE agent loop](../bob_sase_agent_loop/bob_sase_agent_loop.md)
+- [All topics](../public_repositories.md)

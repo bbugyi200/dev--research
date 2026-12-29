@@ -441,5 +441,5 @@ case. If delivery is live, delegated, or uncertain, stop the duplicate and direc
 existing work. The decisive success criterion is that Bob shows the right worker while it runs and
 accepts exactly that worker's delivery afterward.
 
-Related reading · [Agent Log and prior runs](obsidian_agent_log/obsidian_agent_log.md) ·
-[All topics](public_repositories.md)
+Related reading · [Agent Log and prior runs](../obsidian_agent_log/obsidian_agent_log.md) ·
+[All topics](../public_repositories.md)
