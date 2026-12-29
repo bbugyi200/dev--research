@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" font-family="DejaVu Sans, sans-serif">
+<rect width="1000" height="430" fill="#ffffff"/>
+<text x="24" y="38" font-size="21" font-weight="bold" fill="#191919">Both plans edit the same two code files, but no function twice</text>
+<text x="24" y="62" font-size="14" fill="#666666">Functions each plan names, by line number in sase-bob at commit 54071b50</text>
+<rect x="24" y="80" width="14" height="14" rx="3" fill="#257de0"/><text x="45" y="92" font-size="14" fill="#191919">dev-3l (being built now)</text>
+<rect x="250" y="80" width="14" height="14" rx="3" fill="#f47230"/><text x="271" y="92" font-size="14" fill="#191919">dev-3m (approved, starting now)</text>
+<text x="24" y="173" font-size="15" font-weight="bold" fill="#191919">sase_api.py</text>
+<rect x="150.0" y="150" width="806.9" height="34" rx="4" fill="#f3f4f6"/>
+<rect x="421.7" y="150" width="14.3" height="34" rx="2" fill="#257de0"/>
+<rect x="479.7" y="150" width="18.6" height="34" rx="2" fill="#257de0"/>
+<rect x="566.0" y="150" width="13.4" height="34" rx="2" fill="#257de0"/>
+<rect x="618.3" y="150" width="6.6" height="34" rx="2" fill="#257de0"/>
+<rect x="633.6" y="150" width="4.4" height="34" rx="2" fill="#257de0"/>
+<rect x="176.9" y="150" width="4.1" height="34" rx="2" fill="#f47230"/>
+<rect x="232.6" y="150" width="4.0" height="34" rx="2" fill="#f47230"/>
+<text x="176.9" y="138" font-size="13" fill="#191919">dev-3m: who returned a bead</text>
+<text x="421.7" y="204" font-size="13" fill="#191919">dev-3l: how beads are written</text>
+<text x="24" y="293" font-size="15" font-weight="bold" fill="#191919">harvest.py</text>
+<rect x="150.0" y="270" width="674.1" height="34" rx="4" fill="#f3f4f6"/>
+<rect x="798.3" y="270" width="17.3" height="34" rx="2" fill="#257de0"/>
+<rect x="212.4" y="270" width="19.4" height="34" rx="2" fill="#f47230"/>
+<rect x="234.9" y="270" width="6.5" height="34" rx="2" fill="#f47230"/>
+<rect x="328.7" y="270" width="5.8" height="34" rx="2" fill="#f47230"/>
+<rect x="577.4" y="270" width="4.0" height="34" rx="2" fill="#f47230"/>
+<rect x="778.6" y="270" width="4.7" height="34" rx="2" fill="#f47230"/>
+<text x="212.4" y="258" font-size="13" fill="#191919">dev-3m: which agent the card follows</text>
+<text x="815.7" y="324" font-size="13" text-anchor="end" fill="#191919">dev-3l: status for doctor</text>
+<line x1="150" y1="370" x2="960" y2="370" stroke="#e6e6e6"/>
+<line x1="150.0" y1="370" x2="150.0" y2="375" stroke="#666666"/><text x="150.0" y="392" font-size="12" text-anchor="middle" fill="#666666">0</text>
+<line x1="312.0" y1="370" x2="312.0" y2="375" stroke="#666666"/><text x="312.0" y="392" font-size="12" text-anchor="middle" fill="#666666">1,000</text>
+<line x1="474.0" y1="370" x2="474.0" y2="375" stroke="#666666"/><text x="474.0" y="392" font-size="12" text-anchor="middle" fill="#666666">2,000</text>
+<line x1="636.0" y1="370" x2="636.0" y2="375" stroke="#666666"/><text x="636.0" y="392" font-size="12" text-anchor="middle" fill="#666666">3,000</text>
+<line x1="798.0" y1="370" x2="798.0" y2="375" stroke="#666666"/><text x="798.0" y="392" font-size="12" text-anchor="middle" fill="#666666">4,000</text>
+<line x1="960.0" y1="370" x2="960.0" y2="375" stroke="#666666"/><text x="960.0" y="392" font-size="12" text-anchor="middle" fill="#666666">5,000</text>
+<text x="555.0" y="412" font-size="12" text-anchor="middle" fill="#666666">line number</text></svg>
