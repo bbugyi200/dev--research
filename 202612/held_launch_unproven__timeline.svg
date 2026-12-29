@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350">
+<rect width="1000" height="350" fill="#fff"/>
+<text x="20" y="34" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="20" fill="#1F2937" font-weight="700" text-anchor="start">The launch failed within seconds; Bob showed the hold 43 seconds later</text>
+<text x="20" y="56" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" fill="#6B7280" font-weight="400" text-anchor="start">29 December 2026, New York time, to scale</text>
+<line x1="288.0" y1="84" x2="288.0" y2="300" stroke="#E5E7EB"/>
+<text x="288.0" y="320" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" fill="#6B7280" font-weight="400" text-anchor="middle">13:24</text>
+<line x1="564.0" y1="84" x2="564.0" y2="300" stroke="#E5E7EB"/>
+<text x="564.0" y="320" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" fill="#6B7280" font-weight="400" text-anchor="middle">13:25</text>
+<line x1="840.0" y1="84" x2="840.0" y2="300" stroke="#E5E7EB"/>
+<text x="840.0" y="320" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" fill="#6B7280" font-weight="400" text-anchor="middle">13:26</text>
+<text x="20" y="147" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" fill="#1F2937" font-weight="700" text-anchor="start">SASE on</text>
+<text x="20" y="165" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" fill="#1F2937" font-weight="700" text-anchor="start">athena</text>
+<text x="20" y="257" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" fill="#1F2937" font-weight="700" text-anchor="start">The chip</text>
+<line x1="150" y1="155" x2="975" y2="155" stroke="#9CA3AF" stroke-width="2"/>
+<circle cx="159.2" cy="155" r="6" fill="#3B78C2"/>
+<text x="153.2" y="112" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" fill="#3B78C2" font-weight="700" text-anchor="start">13:23:32</text>
+<text x="153.2" y="129" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" fill="#1F2937" font-weight="400" text-anchor="start">Task tagged</text>
+<circle cx="361.6" cy="155" r="6" fill="#3B78C2"/>
+<text x="361.6" y="112" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" fill="#3B78C2" font-weight="700" text-anchor="middle">13:24:16</text>
+<text x="361.6" y="129" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" fill="#1F2937" font-weight="400" text-anchor="middle">Bead created</text>
+<circle cx="513.4" cy="155" r="6" fill="#3B78C2"/>
+<text x="513.4" y="112" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" fill="#3B78C2" font-weight="700" text-anchor="middle">13:24:49</text>
+<text x="513.4" y="129" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" fill="#1F2937" font-weight="400" text-anchor="middle">Launch approved</text>
+<rect x="619.2" y="143" width="32.19999999999993" height="24" fill="#C0392B"/>
+<text x="635.3" y="112" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" fill="#C0392B" font-weight="700" text-anchor="middle">13:25:12 to 13:25:19</text>
+<text x="635.3" y="129" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" fill="#1F2937" font-weight="400" text-anchor="middle">Launcher runs, exits 1</text>
+<text x="635.3" y="187" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" fill="#C0392B" font-weight="400" text-anchor="middle">No agent was started</text>
+<rect x="513.4" y="234" width="333.79999999999995" height="36" fill="#E8F1FB" stroke="#3B78C2"/>
+<text x="681.3" y="257" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" fill="#0F2E52" font-weight="700" text-anchor="middle">Queued</text>
+<rect x="849.1999999999999" y="234" width="125.80000000000007" height="36" fill="#FFF7E6" stroke="#C77C02"/>
+<text x="912.0999999999999" y="257" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" fill="#4A3000" font-weight="700" text-anchor="middle">Held</text>
+<text x="849.1999999999999" y="290" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" fill="#8A5600" font-weight="700" text-anchor="middle">13:26:02</text>
+</svg>
