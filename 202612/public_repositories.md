@@ -55,10 +55,17 @@ for the implemented behavior.
 | -------- | -------------- |
 | [Host-resolved evidence links](../202612/agent_evidence_link_resolution/agent_evidence_link_resolution.md) | Resolve agent evidence against hosted repositories and store verified, pinned links as renderer-owned suffixes in Bob notes. |
 
+## [bobs-org/bob-plugins](https://github.com/bobs-org/bob-plugins)
+
+| Research | What it covers |
+| -------- | -------------- |
+| [Reviewing a plan from its Agent Card](obsidian_plan_review/obsidian_plan_review.md) | Why the card itself widens into a plan reader, shows the plan as inert text, and sends exactly the decisions on screen. |
+
 ## [bobs-org/sase-bob](https://github.com/bobs-org/sase-bob)
 
 | Research | What it covers |
 | -------- | -------------- |
+| [Handing a task to an agent from the task's own line](bob_sase_agent_loop/bob_sase_agent_loop_public_design.md) | Why the tag becomes a link to the agent, the claim comes before the launch, and only a person settles the task. |
 | [Host-resolved evidence links](../202612/agent_evidence_link_resolution/agent_evidence_link_resolution.md) | Enrich agent evidence during harvest and repair existing links with a dry-run-first relink command. |
 | [Copies of linked tasks](recursive_task_snapshots/recursive_task_snapshots__final.md) | Why a copy follows outgoing links, stops at beads, and keeps further tasks in the same file. |
 | [Linked research reports](bob_task_report_links/bob_task_report_links.md) | Why beads name confirmed research reports on existing Linked Tasks rows, omit their own agents' reports, gate private repositories, and fix cross-project audited reads first. |

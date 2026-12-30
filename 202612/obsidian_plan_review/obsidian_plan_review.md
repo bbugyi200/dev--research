@@ -1,5 +1,7 @@
 # Reviewing a plan from its Agent Card in Obsidian
 
+[Bob Ledger Tools](https://github.com/bobs-org/bob-plugins/blob/2c921f90c6022b1ecb4f597e87601f5772840a84/plugins/bob-ledger-tools/src/271m-plugin-agent-gateway.js#L536) · [plan reader docs](https://github.com/bobs-org/bob-plugins/blob/master/docs/agent-plan-reader.md) · 2026-12 · Public research edition
+
 > **Research query:** Lead the design for giving Agent Card gates in Obsidian excellent
 > support for viewing plan files, so that it is intuitive, reliable, and beautiful, and
 > help decide the best way to implement it: ideally the plan is rendered right there in
@@ -267,5 +269,3 @@ after release, skip the later work.
 - [gem](obsidian_plan_review__gem.md): widening the card, recovery cases, layered close keys
 - [Host-resolved evidence links](../agent_evidence_link_resolution/agent_evidence_link_resolution.md)
 - [All topics](../public_repositories.md)
-
-[Bob Ledger Tools](https://github.com/bobs-org/bob-plugins/blob/2c921f90c6022b1ecb4f597e87601f5772840a84/plugins/bob-ledger-tools/src/271m-plugin-agent-gateway.js#L536) · 2026-12 · Public research edition
