@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="560" viewBox="0 0 1240 560">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6B7280"/></marker></defs>
+<rect width="1240" height="560" fill="#fff"/>
+<text x="30" y="46" font-family="Inter, DejaVu Sans, sans-serif" font-size="28" font-weight="700" fill="#1B2733" text-anchor="start" >Write one line, check the plan, follow one card</text>
+<text x="30" y="76" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#5B6875" text-anchor="start" >Proposed design. The task keeps the text exactly as written; the added agent appears only in the preview and on the card.</text>
+<rect x="30" y="104" width="350" height="430" rx="14" fill="#FBFCFD" stroke="#D5DCE3" stroke-width="1.5"/>
+<circle cx="60" cy="134" r="14" fill="#3B78C2"/>
+<text x="60" y="141" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" >1</text>
+<text x="84" y="141" font-family="Inter, DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#1B2733" text-anchor="start" >Write</text>
+<rect x="54" y="176" width="20" height="20" rx="5" fill="#fff" stroke="#6B7280" stroke-width="2"/>
+<text x="86" y="193" font-family="Inter, DejaVu Sans, sans-serif" font-size="19" font-weight="600" fill="#1B2733" text-anchor="start" >Stop the cache serving</text>
+<text x="86" y="219" font-family="Inter, DejaVu Sans, sans-serif" font-size="19" font-weight="600" fill="#1B2733" text-anchor="start" >old values</text>
+<rect x="196" y="200" width="80" height="26" rx="13" fill="#EDE7F9" stroke="#7A5BC0" stroke-width="1.2"/>
+<text x="236" y="219" font-family="Inter, DejaVu Sans, sans-serif" font-size="16" font-weight="600" fill="#4B2E91" text-anchor="middle" >#agent</text>
+<rect x="54" y="248" width="302" height="108" rx="8" fill="#F3F5F7" stroke="#DDE3E8" stroke-width="1.2"/>
+<text x="68" y="274" font-family="DejaVu Sans Mono, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#5B6875" text-anchor="start" xml:space="preserve">sase</text>
+<text x="68" y="304" font-family="DejaVu Sans Mono, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#24303B" text-anchor="start" xml:space="preserve">%{%m:opus | %m:sonnet}</text>
+<text x="68" y="332" font-family="DejaVu Sans Mono, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#24303B" text-anchor="start" xml:space="preserve">Add a regression test.</text>
+<text x="54" y="398" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#5B6875" text-anchor="start" >Same syntax as the SASE</text>
+<text x="54" y="422" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#5B6875" text-anchor="start" >composer. No owner, names or</text>
+<text x="54" y="446" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#5B6875" text-anchor="start" >waits to spell out.</text>
+<rect x="400" y="104" width="390" height="430" rx="14" fill="#FBFCFD" stroke="#D5DCE3" stroke-width="1.5"/>
+<circle cx="430" cy="134" r="14" fill="#3B78C2"/>
+<text x="430" y="141" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" >2</text>
+<text x="454" y="141" font-family="Inter, DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#1B2733" text-anchor="start" >Check</text>
+<text x="424" y="190" font-family="Inter, DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#1B2733" text-anchor="start" >Swarm · 3 agents · 1 result</text>
+<rect x="424" y="212" width="342" height="50" rx="9" fill="#fff" stroke="#D5DCE3" stroke-width="1.2"/>
+<text x="440" y="244" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#1B2733" text-anchor="start" >opus</text>
+<text x="520" y="244" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#5B6875" text-anchor="start" >saves a diff</text>
+<rect x="424" y="274" width="342" height="50" rx="9" fill="#fff" stroke="#D5DCE3" stroke-width="1.2"/>
+<text x="440" y="306" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#1B2733" text-anchor="start" >sonnet</text>
+<text x="520" y="306" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#5B6875" text-anchor="start" >saves a diff</text>
+<rect x="424" y="336" width="342" height="50" rx="9" fill="#DFF3E6" stroke="#2E7D4F" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="440" y="368" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#123D24" text-anchor="start" >land</text>
+<text x="520" y="368" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#123D24" text-anchor="start" >picks one, tests, commits</text>
+<text x="424" y="424" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="600" fill="#2E7D4F" text-anchor="start" >land added by SASE · returns the task</text>
+<text x="424" y="462" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#5B6875" text-anchor="start" >To choose for yourself, end the block</text>
+<text x="424" y="486" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#5B6875" text-anchor="start" >with your own step.</text>
+<rect x="810" y="104" width="400" height="430" rx="14" fill="#FBFCFD" stroke="#D5DCE3" stroke-width="1.5"/>
+<circle cx="840" cy="134" r="14" fill="#3B78C2"/>
+<text x="840" y="141" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" >3</text>
+<text x="864" y="141" font-family="Inter, DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#1B2733" text-anchor="start" >Follow</text>
+<rect x="834" y="166" width="352" height="46" rx="23" fill="#E8F1FB" stroke="#3B78C2" stroke-width="1.5"/>
+<text x="854" y="196" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#0F2E52" text-anchor="start" >Running</text>
+<text x="956" y="196" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#0F2E52" text-anchor="start" >1 of 3 done</text>
+<rect x="834" y="222" width="352" height="46" rx="23" fill="#FFF7E6" stroke="#C77C02" stroke-width="1.5"/>
+<text x="854" y="252" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#4A3000" text-anchor="start" >Needs you</text>
+<text x="956" y="252" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#4A3000" text-anchor="start" >sonnet has a question</text>
+<rect x="834" y="278" width="352" height="46" rx="23" fill="#E8F1FB" stroke="#3B78C2" stroke-width="1.5"/>
+<text x="854" y="308" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#0F2E52" text-anchor="start" >Running</text>
+<text x="956" y="308" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#0F2E52" text-anchor="start" >2 of 3 done · landing</text>
+<rect x="834" y="334" width="352" height="46" rx="23" fill="#E7F5EC" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="854" y="364" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#123D24" text-anchor="start" >Review</text>
+<text x="956" y="364" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#123D24" text-anchor="start" >opus chosen · test added</text>
+<text x="834" y="416" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="600" fill="#5B6875" text-anchor="start" >If a member fails</text>
+<rect x="834" y="430" width="352" height="46" rx="23" fill="#FDECEC" stroke="#C0392B" stroke-width="1.5"/>
+<text x="854" y="460" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#5F1414" text-anchor="start" >Failed</text>
+<text x="956" y="460" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#5F1414" text-anchor="start" >sonnet failed · retry it</text>
+<text x="834" y="508" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#5B6875" text-anchor="start" >Retry restarts only the member that failed.</text>
+</svg>

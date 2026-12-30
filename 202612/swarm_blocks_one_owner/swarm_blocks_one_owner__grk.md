@@ -25,7 +25,7 @@ Raw `---` is an error: "Raw top-level `---` fan-out is unsafe in a SASE block. U
 
 That gate is the right safety rail for a compiler that can only name one owner inside a macro that already lists its members. It is a poor steady state. `#research_swarm` works because its author already picked `.final` or `.plan`. A two-model review, a three-step pipeline, and a hand-written team all fail the same diagnostic, for different reasons.
 
-The composer can already list every agent a prompt will start, without launching any. [`plan_launch_slots`](https://github.com/sase-org/sase/blob/b71b8f12ca40557da7c66206d70eac1d1f2fa857/src/sase/agent/launch_slots.py#L1) expands macro swarms, then `%repeat`, then `%{...}`. Typed admission plans `%if` and `%proc`. Bob's block compiler does not use that plan. It special-cases `task_dispatch`. The earlier study of macro-agnostic recipes reached the same conclusion: share the planner, keep one assignee, and add a combining agent only when the author needs one ([`bob_macro_agnostic_recipes.md`](bob_macro_agnostic_recipes.md)).
+The composer can already list every agent a prompt will start, without launching any. [`plan_launch_slots`](https://github.com/sase-org/sase/blob/b71b8f12ca40557da7c66206d70eac1d1f2fa857/src/sase/agent/launch_slots.py#L1) expands macro swarms, then `%repeat`, then `%{...}`. Typed admission plans `%if` and `%proc`. Bob's block compiler does not use that plan. It special-cases `task_dispatch`. The earlier study of macro-agnostic recipes reached the same conclusion: share the planner, keep one assignee, and add a combining agent only when the author needs one ([`bob_macro_agnostic_recipes.md`](../bob_macro_agnostic_recipes.md)).
 
 ## Where the requested closer goes wrong
 
@@ -255,7 +255,7 @@ I would ship the dry-run tree, the covering-sink rule, and a visible `%join` wit
 
 ## Evidence
 
-Read-only against sase `b71b8f12`, sase-core `a30b8321`, sase-bob `b56aa123`, and bob-cli `525aa8ab`. No agents were launched. Line citations are those revisions. The prior recommendation to share the planner and keep a single assignee is [`bob_macro_agnostic_recipes.md`](bob_macro_agnostic_recipes.md).
+Read-only against sase `b71b8f12`, sase-core `a30b8321`, sase-bob `b56aa123`, and bob-cli `525aa8ab`. No agents were launched. Line citations are those revisions. The prior recommendation to share the planner and keep a single assignee is [`bob_macro_agnostic_recipes.md`](../bob_macro_agnostic_recipes.md).
 
 ## Change History
 

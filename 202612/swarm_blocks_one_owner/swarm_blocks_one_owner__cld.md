@@ -40,7 +40,7 @@ accepted **14 of 15** swarm shapes. The failure was two copies of `#research_swa
 whose agents got the same names; each copy needs its own prefix.
 
 **One existing bug matters now.** A macro that contains `---` but lacks the `swarm` tag
-isn't refused. An [earlier study](bob_macro_agnostic_recipes.md) found that it runs as one
+isn't refused. An [earlier study](../bob_macro_agnostic_recipes.md) found that it runs as one
 worker and keeps only the first step. Fix that even if nothing else here is built.
 
 ## How is the owner chosen?
@@ -255,4 +255,4 @@ start of its block code. I launched no agents.
 - **Proposed names:** `land_task`, `until=settled`, `wait.results` and `modes.swarm`
   don't exist yet.
 
-[Earlier feasibility study](bob_macro_agnostic_recipes.md) · [Block guide](sase_blocks_user_guide.md) · [Block design study](sase_macro_code_blocks/sase_macro_code_blocks__final.md) · [All topics](public_repositories.md)
+[Earlier feasibility study](../bob_macro_agnostic_recipes.md) · [Block guide](../sase_blocks_user_guide.md) · [Block design study](../sase_macro_code_blocks/sase_macro_code_blocks__final.md) · [All topics](../public_repositories.md)

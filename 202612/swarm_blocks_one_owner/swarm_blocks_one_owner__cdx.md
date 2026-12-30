@@ -121,7 +121,7 @@ coverage. Keep the separate runtime checks for success, output quality and autho
 
 ## What actually works today
 
-The [earlier study](bob_macro_agnostic_recipes.md) identified a split between composer
+The [earlier study](../bob_macro_agnostic_recipes.md) identified a split between composer
 planning and Bob compilation. I tested that split again on the revisions linked here.
 The following are read-only results, independent of its sample.
 
@@ -496,8 +496,8 @@ answers, no false Review, and no private content in diagnostics. End-to-end test
 remains for implementation.
 
 Related reading includes the
-[macro-agnostic recipe study](bob_macro_agnostic_recipes.md) and
-[All topics](public_repositories.md).
+[macro-agnostic recipe study](../bob_macro_agnostic_recipes.md) and
+[All topics](../public_repositories.md).
 
 ## Recommended solution
 
