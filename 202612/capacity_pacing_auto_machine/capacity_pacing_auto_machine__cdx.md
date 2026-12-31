@@ -454,4 +454,4 @@ save, and persist one named machine. Keep the laptop manual-only. If no machine
 can be trusted, preserve the draft and make choosing by hand immediate. Defer a
 distributed scheduler until measured waiting times justify it.
 
-[Why the bridge claims a task before launching](bob_sase_agent_loop/bob_sase_agent_loop_public_design.md) · [All topics](public_repositories.md)
+[Why the bridge claims a task before launching](../bob_sase_agent_loop/bob_sase_agent_loop_public_design.md) · [All topics](../public_repositories.md)

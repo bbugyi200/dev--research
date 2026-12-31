@@ -165,11 +165,11 @@ Acceptance worth pinning in the plan:
 
 ## Publication
 
-This file is one research perspective. The canonical edition, when the linker publishes it, should add a row under [bobs-org/bob-cli](public_repositories.md) in this directory, point the bob-cli capture or agents page at that row with a full GitHub URL, and keep this report's opening line and the link below. Current docs stay the authority for behavior that has shipped. The glance still does not choose a machine until this policy lands.
+This file is one research perspective. The canonical edition, when the linker publishes it, should add a row under [bobs-org/bob-cli](../public_repositories.md) in this directory, point the bob-cli capture or agents page at that row with a full GitHub URL, and keep this report's opening line and the link below. Current docs stay the authority for behavior that has shipped. The glance still does not choose a machine until this policy lands.
 
 ## Related reading
 
 - [Bob reads capacity from the gateway](https://github.com/bobs-org/bob-cli/blob/main/docs/agents.md) and the MACHINE menu contract in the capture JSON reference. Those pages are the behavior this policy extends.
 - [What holds capacity](https://github.com/sase-org/sase/blob/main/docs/reference/runner-slots.md) states that a queued agent adds nothing to occupied capacity.
 - [Usage pacing](https://github.com/sase-org/sase/blob/main/docs/reference/providers/usage.md) is the other pacing policy: model choice on a machine that already has the task.
-- [All topics](public_repositories.md)
+- [All topics](../public_repositories.md)

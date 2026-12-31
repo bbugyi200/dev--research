@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="688" viewBox="0 0 960 688"><rect width="960" height="688" fill="#ffffff"/>
+<text x="24" y="46" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="13" fill="#666666" font-weight="600" text-anchor="start" >1 · TYPE</text>
+<rect x="24" y="58" width="58.8" height="30" rx="7" fill="#fff" stroke="#b9b9bf" stroke-width="1.3"/>
+<text x="53.4" y="78" font-family="'JetBrains Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#191919" font-weight="500" text-anchor="middle" >%o:a</text>
+<text x="24" y="112" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="13" fill="#666666" font-weight="400" text-anchor="start" >Bob adds the recipe line</text>
+<text x="24" y="130" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="13" fill="#666666" font-weight="400" text-anchor="start" >and picks a machine</text>
+<rect x="212" y="24" width="724" height="136" rx="12" fill="#f3f3f4" stroke="#d9d9dc"/>
+<text x="236" y="56" font-family="'JetBrains Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#191919" font-weight="400" text-anchor="start" xml:space="preserve">Fix retries </text>
+<text x="344.36" y="56" font-family="'JetBrains Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#6a4ce2" font-weight="500" text-anchor="start" xml:space="preserve">@work^retries</text>
+<text x="461.75" y="56" font-family="'JetBrains Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#666666" font-weight="500" text-anchor="start" xml:space="preserve"> %o:agent</text>
+<text x="236" y="81" font-family="'JetBrains Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#191919" font-weight="400" text-anchor="start" xml:space="preserve">  </text>
+<text x="254.06" y="81" font-family="'JetBrains Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#666666" font-weight="500" text-anchor="start" xml:space="preserve">%sase:</text>
+<text x="308.24" y="81" font-family="'JetBrains Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#191919" font-weight="700" text-anchor="start" xml:space="preserve">auto</text>
+<text x="344.36" y="81" font-family="'JetBrains Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#191919" font-weight="400" text-anchor="start" xml:space="preserve"> </text>
+<rect x="354.39" y="67" width="2" height="19" fill="#257de0"/>
+<line x1="236" y1="100" x2="912" y2="100" stroke="#d9d9dc"/>
+<text x="236" y="130" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" fill="#666666" font-weight="400" text-anchor="start" >runs on</text>
+<circle cx="301" cy="125" r="5" fill="#e76624"/>
+<text x="313" y="130" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" fill="#191919" font-weight="600" text-anchor="start" >south</text>
+<text x="358" y="130" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" fill="#666666" font-weight="400" text-anchor="start" >· auto · 40% free</text>
+<text x="912" y="130" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="13" fill="#666666" font-weight="400" text-anchor="end" >⌫ choose machine</text>
+<text x="24" y="210" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="13" fill="#666666" font-weight="600" text-anchor="start" >2 · OPTIONAL</text>
+<rect x="24" y="222" width="31.2" height="30" rx="7" fill="#fff" stroke="#b9b9bf" stroke-width="1.3"/>
+<text x="39.6" y="242" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="15" fill="#191919" font-weight="500" text-anchor="middle" >⌫</text>
+<text x="24" y="276" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="13" fill="#666666" font-weight="400" text-anchor="start" >Takes back only “auto”</text>
+<text x="24" y="294" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="13" fill="#666666" font-weight="400" text-anchor="start" >and opens the menu</text>
+<rect x="212" y="188" width="724" height="290" rx="12" fill="#f3f3f4" stroke="#d9d9dc"/>
+<text x="236" y="220" font-family="'JetBrains Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#191919" font-weight="400" text-anchor="start" xml:space="preserve">Fix retries </text>
+<text x="344.36" y="220" font-family="'JetBrains Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#6a4ce2" font-weight="500" text-anchor="start" xml:space="preserve">@work^retries</text>
+<text x="461.75" y="220" font-family="'JetBrains Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#666666" font-weight="500" text-anchor="start" xml:space="preserve"> %o:agent</text>
+<text x="236" y="245" font-family="'JetBrains Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#191919" font-weight="400" text-anchor="start" xml:space="preserve">  </text>
+<text x="254.06" y="245" font-family="'JetBrains Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#666666" font-weight="500" text-anchor="start" xml:space="preserve">%sase:</text>
+<rect x="309.24" y="231" width="2" height="19" fill="#257de0"/>
+<line x1="236" y1="264" x2="912" y2="264" stroke="#d9d9dc"/>
+<text x="236" y="288" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="12" fill="#666666" font-weight="600" text-anchor="start" letter-spacing="1">MACHINE</text>
+<rect x="226" y="300" width="696" height="32" rx="7" fill="#cce3fd"/>
+<circle cx="243" cy="316" r="5" fill="#2370cd"/>
+<text x="260" y="321" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14.5" fill="#191919" font-weight="600" text-anchor="start" >north</text>
+<text x="336" y="321" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" fill="#666666" font-weight="400" text-anchor="start" >default · main server · 7 free</text>
+<rect x="884" y="305" width="22" height="22" rx="5" fill="#fff" stroke="#c4c4c9"/>
+<text x="895" y="321" font-family="'JetBrains Mono','DejaVu Sans Mono',monospace" font-size="13" fill="#191919" font-weight="500" text-anchor="middle" >n</text>
+<circle cx="243" cy="350" r="5" fill="#e76624"/>
+<text x="260" y="355" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14.5" fill="#191919" font-weight="600" text-anchor="start" >south</text>
+<text x="336" y="355" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" fill="#666666" font-weight="400" text-anchor="start" >second server · 8 free</text>
+<rect x="884" y="339" width="22" height="22" rx="5" fill="#fff" stroke="#c4c4c9"/>
+<text x="895" y="355" font-family="'JetBrains Mono','DejaVu Sans Mono',monospace" font-size="13" fill="#191919" font-weight="500" text-anchor="middle" >s</text>
+<circle cx="243" cy="384" r="5" fill="#008a17"/>
+<text x="260" y="389" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14.5" fill="#191919" font-weight="600" text-anchor="start" >laptop</text>
+<text x="336" y="389" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" fill="#666666" font-weight="400" text-anchor="start" >4 free · not automatic</text>
+<rect x="884" y="373" width="22" height="22" rx="5" fill="#fff" stroke="#c4c4c9"/>
+<text x="895" y="389" font-family="'JetBrains Mono','DejaVu Sans Mono',monospace" font-size="13" fill="#191919" font-weight="500" text-anchor="middle" >l</text>
+<circle cx="243" cy="418" r="4.2" fill="none" stroke="#666666" stroke-width="1.6"/>
+<text x="260" y="423" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14.5" fill="#191919" font-weight="600" text-anchor="start" >auto</text>
+<text x="336" y="423" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" fill="#666666" font-weight="400" text-anchor="start" >south right now · 40% free</text>
+<text x="236" y="462" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="13" fill="#666666" font-weight="400" text-anchor="start" >Where should this run?   ⏎ default · ⌫ keep %o:agent</text>
+<text x="24" y="528" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="13" fill="#666666" font-weight="600" text-anchor="start" >3 · SAVE</text>
+<rect x="24" y="540" width="31.2" height="30" rx="7" fill="#fff" stroke="#b9b9bf" stroke-width="1.3"/>
+<text x="39.6" y="560" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="15" fill="#191919" font-weight="500" text-anchor="middle" >⏎</text>
+<text x="24" y="594" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="13" fill="#666666" font-weight="400" text-anchor="start" >With “#plan” typed, the task</text>
+<text x="24" y="612" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="13" fill="#666666" font-weight="400" text-anchor="start" >gets one real machine name</text>
+<rect x="212" y="506" width="724" height="158" rx="12" fill="#f3f3f4" stroke="#d9d9dc"/>
+<text x="236" y="536" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="12" fill="#666666" font-weight="600" text-anchor="start" letter-spacing="1">IN THE NOTE</text>
+<text x="236" y="564" font-family="'JetBrains Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#191919" font-weight="400" text-anchor="start" xml:space="preserve">- [ ] #task Fix retries </text>
+<text x="452.71999999999997" y="564" font-family="'JetBrains Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#666666" font-weight="500" text-anchor="start" xml:space="preserve">#agent</text>
+<text x="506.9" y="564" font-family="'JetBrains Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#6a4ce2" font-weight="400" text-anchor="start" xml:space="preserve"> ^retries</text>
+<text x="236" y="589" font-family="'JetBrains Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#666666" font-weight="400" text-anchor="start" xml:space="preserve">    ```sase </text>
+<text x="344.36" y="589" font-family="'JetBrains Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#191919" font-weight="700" text-anchor="start" xml:space="preserve">@south</text>
+<text x="236" y="614" font-family="'JetBrains Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#191919" font-weight="400" text-anchor="start" xml:space="preserve">    #plan</text>
+<text x="236" y="639" font-family="'JetBrains Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#666666" font-weight="400" text-anchor="start" xml:space="preserve">    ```</text>
+<text x="912" y="564" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="13" fill="#666666" font-weight="400" text-anchor="end" >never “@auto”</text>
+</svg>

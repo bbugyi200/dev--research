@@ -299,8 +299,8 @@ move that step up.
 - `sase-core`: `crates/sase_gateway/src/capacity.rs`
 - `sase-bob`: `docs/dispatch.md`, `src/bob_sase/tick.py`
 - Earlier research:
-  [Show each machine's free agent slots](machine_capacity_at_a_glance__cld.md) and
-  [Show runner capacity where a machine is chosen](capacity_obsidian_menu_bar__grk.md).
+  [Show each machine's free agent slots](../machine_capacity_at_a_glance__cld.md) and
+  [Show runner capacity where a machine is chosen](../capacity_obsidian_menu_bar__grk.md).
   The second rejected automatic picking because a task names one owner. Writing a real
   name at capture keeps that rule.
 

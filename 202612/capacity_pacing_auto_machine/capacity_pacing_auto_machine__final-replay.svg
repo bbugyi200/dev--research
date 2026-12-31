@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430"><rect width="960" height="430" fill="#ffffff"/>
+<text x="24" y="34" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="18" fill="#191919" font-weight="600" text-anchor="start" >Every capacity rule beats picking by hand. Subtracting the queue helps least.</text>
+<text x="24" y="57" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" fill="#666666" font-weight="400" text-anchor="start" >Share of replayed captures whose first agent waited more than 5 minutes for room</text>
+<text x="312" y="96" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" fill="#191919" font-weight="600" text-anchor="start" >At today's limits</text>
+<line x1="312.0" y1="112" x2="312.0" y2="364" stroke="#b5b5b5" stroke-width="1"/>
+<text x="312.0" y="382" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="12" fill="#666666" font-weight="400" text-anchor="middle" >0%</text>
+<line x1="401.3333333333333" y1="112" x2="401.3333333333333" y2="364" stroke="#e3e3e3" stroke-width="1"/>
+<text x="401.3333333333333" y="382" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="12" fill="#666666" font-weight="400" text-anchor="middle" >20%</text>
+<line x1="490.66666666666663" y1="112" x2="490.66666666666663" y2="364" stroke="#e3e3e3" stroke-width="1"/>
+<text x="490.66666666666663" y="382" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="12" fill="#666666" font-weight="400" text-anchor="middle" >40%</text>
+<line x1="580.0" y1="112" x2="580.0" y2="364" stroke="#e3e3e3" stroke-width="1"/>
+<text x="580.0" y="382" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="12" fill="#666666" font-weight="400" text-anchor="middle" >60%</text>
+<path d="M312 122 h143.1 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-143.1 z" fill="#a9b0b8"/>
+<rect x="463.07657095297543" y="122" width="31" height="20" fill="#fff"/>
+<text x="466.07657095297543" y="137" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" fill="#191919" font-weight="400" text-anchor="start" >33%</text>
+<path d="M312 164 h13.2 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-13.2 z" fill="#a9b0b8"/>
+<rect x="333.2170203911777" y="164" width="22" height="20" fill="#fff"/>
+<text x="336.2170203911777" y="179" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" fill="#191919" font-weight="400" text-anchor="start" >4%</text>
+<path d="M312 206 h1.6 a1.5683520599250937 1.5683520599250937 0 0 1 1.5683520599250937 1.5683520599250937 v16.863295880149813 a1.5683520599250937 1.5683520599250937 0 0 1 -1.5683520599250937 1.5683520599250937 h-1.6 z" fill="#a9b0b8"/>
+<rect x="319.1367041198502" y="206" width="40" height="20" fill="#fff"/>
+<text x="322.1367041198502" y="221" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" fill="#191919" font-weight="400" text-anchor="start" >0.7%</text>
+<path d="M312 248 h1.3 a1.2895339159384105 1.2895339159384105 0 0 1 1.2895339159384105 1.2895339159384105 v17.42093216812318 a1.2895339159384105 1.2895339159384105 0 0 1 -1.2895339159384105 1.2895339159384105 h-1.3 z" fill="#a9b0b8"/>
+<rect x="318.57906783187684" y="248" width="40" height="20" fill="#fff"/>
+<text x="321.57906783187684" y="263" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" fill="#191919" font-weight="400" text-anchor="start" >0.6%</text>
+<path d="M312 290 h1.4 a1.3592384519350813 1.3592384519350813 0 0 1 1.3592384519350813 1.3592384519350813 v17.28152309612984 a1.3592384519350813 1.3592384519350813 0 0 1 -1.3592384519350813 1.3592384519350813 h-1.4 z" fill="#a9b0b8"/>
+<rect x="318.71847690387017" y="290" width="40" height="20" fill="#fff"/>
+<text x="321.71847690387017" y="305" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" fill="#191919" font-weight="400" text-anchor="start" >0.6%</text>
+<path d="M312 332 h1.4 a1.3940907199334167 1.3940907199334167 0 0 1 1.3940907199334167 1.3940907199334167 v17.211818560133167 a1.3940907199334167 1.3940907199334167 0 0 1 -1.3940907199334167 1.3940907199334167 h-1.4 z" fill="#257de0"/>
+<rect x="318.78818143986683" y="332" width="40" height="20" fill="#fff"/>
+<text x="321.78818143986683" y="347" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" fill="#191919" font-weight="600" text-anchor="start" >0.6%</text>
+<text x="642" y="96" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" fill="#191919" font-weight="600" text-anchor="start" >With a quarter less capacity</text>
+<line x1="642.0" y1="112" x2="642.0" y2="364" stroke="#b5b5b5" stroke-width="1"/>
+<text x="642.0" y="382" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="12" fill="#666666" font-weight="400" text-anchor="middle" >0%</text>
+<line x1="731.3333333333334" y1="112" x2="731.3333333333334" y2="364" stroke="#e3e3e3" stroke-width="1"/>
+<text x="731.3333333333334" y="382" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="12" fill="#666666" font-weight="400" text-anchor="middle" >20%</text>
+<line x1="820.6666666666666" y1="112" x2="820.6666666666666" y2="364" stroke="#e3e3e3" stroke-width="1"/>
+<text x="820.6666666666666" y="382" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="12" fill="#666666" font-weight="400" text-anchor="middle" >40%</text>
+<line x1="910.0" y1="112" x2="910.0" y2="364" stroke="#e3e3e3" stroke-width="1"/>
+<text x="910.0" y="382" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="12" fill="#666666" font-weight="400" text-anchor="middle" >60%</text>
+<path d="M642 122 h231.7 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-231.7 z" fill="#a9b0b8"/>
+<rect x="881.671036204744" y="122" width="31" height="20" fill="#fff"/>
+<text x="884.671036204744" y="137" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" fill="#191919" font-weight="400" text-anchor="start" >53%</text>
+<path d="M642 164 h72.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-72.0 z" fill="#a9b0b8"/>
+<rect x="721.9779442363712" y="164" width="31" height="20" fill="#fff"/>
+<text x="724.9779442363712" y="179" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" fill="#191919" font-weight="400" text-anchor="start" >17%</text>
+<path d="M642 206 h34.3 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-34.3 z" fill="#a9b0b8"/>
+<rect x="684.2677902621723" y="206" width="22" height="20" fill="#fff"/>
+<text x="687.2677902621723" y="221" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" fill="#191919" font-weight="400" text-anchor="start" >9%</text>
+<path d="M642 248 h19.8 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-19.8 z" fill="#a9b0b8"/>
+<rect x="669.8389513108614" y="248" width="22" height="20" fill="#fff"/>
+<text x="672.8389513108614" y="263" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" fill="#191919" font-weight="400" text-anchor="start" >5%</text>
+<path d="M642 290 h19.3 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-19.3 z" fill="#a9b0b8"/>
+<rect x="669.2813150228881" y="290" width="22" height="20" fill="#fff"/>
+<text x="672.2813150228881" y="305" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" fill="#191919" font-weight="400" text-anchor="start" >5%</text>
+<path d="M642 332 h17.9 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-17.9 z" fill="#257de0"/>
+<rect x="667.8872243029547" y="332" width="22" height="20" fill="#fff"/>
+<text x="670.8872243029547" y="347" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" fill="#191919" font-weight="600" text-anchor="start" >5%</text>
+<text x="24" y="137" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" fill="#191919" font-weight="400" text-anchor="start" >Always the default machine</text>
+<text x="24" y="179" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" fill="#191919" font-weight="400" text-anchor="start" >Picked by hand (what happened)</text>
+<text x="24" y="221" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" fill="#191919" font-weight="400" text-anchor="start" >Percentage free, minus the queue</text>
+<text x="24" y="263" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" fill="#191919" font-weight="400" text-anchor="start" >Most free units</text>
+<text x="24" y="305" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" fill="#191919" font-weight="400" text-anchor="start" >Percentage left after the agent starts</text>
+<text x="24" y="347" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14" fill="#191919" font-weight="600" text-anchor="start" >Room first, then percentage free</text>
+<text x="24" y="364" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="12" fill="#1b64be" font-weight="600" text-anchor="start" >Recommended</text>
+<text x="24" y="416" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="12" fill="#666666" font-weight="400" text-anchor="start" >Simulated: 267 real captures from Dec 21–31 replayed 24 times against both servers’ recorded load. Startup time is not included.</text>
+</svg>
