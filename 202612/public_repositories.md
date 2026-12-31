@@ -54,7 +54,7 @@ for the implemented behavior.
 | Research | What it covers |
 | -------- | -------------- |
 | [Host-resolved evidence links](../202612/agent_evidence_link_resolution/agent_evidence_link_resolution.md) | Resolve agent evidence against hosted repositories and store verified, pinned links as renderer-owned suffixes in Bob notes. |
-| [Letting Bob pick the machine](capacity_pacing_auto_machine/capacity_pacing_auto_machine__final.md) | Why `%sase:auto` chooses once at capture and saves a real machine name, why room comes before percentage free, and why the queue counts only when every machine is full. |
+| [Letting Bob pick the machine](capacity_pacing_auto_machine/capacity_pacing_auto_machine.md) | Why `%sase:auto` chooses once at capture and saves a real machine name, why room comes before percentage free, and why the queue counts only when every machine is full. |
 
 ## [bobs-org/bob-plugins](https://github.com/bobs-org/bob-plugins)
 
