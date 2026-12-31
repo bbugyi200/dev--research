@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="640" viewBox="0 0 1240 640">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6B7280"/></marker></defs>
+<rect width="1240" height="640" fill="#fff"/>
+<text x="30.0" y="46.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="28" font-weight="700" fill="#1B2733" text-anchor="start">Everyone hears you. One agent answers.</text>
+<text x="30.0" y="76.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#5B6875" text-anchor="start">Proposed. Following starts at launch, so there is nothing to type.</text>
+<rect x="30" y="104" width="380" height="506" rx="14" fill="#fff" stroke="#D5DCE3" stroke-width="1.5"/>
+<text x="50.0" y="138.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#1B2733" text-anchor="start">1 · Hear</text>
+<rect x="430" y="104" width="380" height="506" rx="14" fill="#fff" stroke="#D5DCE3" stroke-width="1.5"/>
+<text x="450.0" y="138.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#1B2733" text-anchor="start">2 · Contribute</text>
+<rect x="830" y="104" width="380" height="506" rx="14" fill="#fff" stroke="#D5DCE3" stroke-width="1.5"/>
+<text x="850.0" y="138.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#1B2733" text-anchor="start">3 · See it in Obsidian</text>
+<rect x="120" y="160" width="200" height="56" rx="10" fill="#FFF7E6" stroke="#C77C02" stroke-width="1.5"/>
+<text x="220.0" y="194.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="600" fill="#4A3000" text-anchor="middle">You edit the task</text>
+<path d="M220 216C220 235.0,220 235.0,220 252" fill="none" stroke="#6B7280" stroke-width="2" marker-end="url(#a)"/>
+<rect x="100" y="256" width="240" height="56" rx="10" fill="#E7F5EC" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="220.0" y="290.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="600" fill="#123D24" text-anchor="middle">One note on the bead</text>
+<path d="M220 312C220 342.0,102 342.0,102 370" fill="none" stroke="#6B7280" stroke-width="2" marker-end="url(#a)"/>
+<rect x="50" y="374" width="104" height="50" rx="10" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="102.0" y="405.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="600" fill="#1F2937" text-anchor="middle">cdx</text>
+<path d="M220 312C220 342.0,220 342.0,220 370" fill="none" stroke="#6B7280" stroke-width="2" marker-end="url(#a)"/>
+<rect x="168" y="374" width="104" height="50" rx="10" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="220.0" y="405.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="600" fill="#1F2937" text-anchor="middle">final</text>
+<path d="M220 312C220 342.0,338 342.0,338 370" fill="none" stroke="#6B7280" stroke-width="2" marker-end="url(#a)"/>
+<rect x="286" y="374" width="104" height="50" rx="10" fill="#E8F1FB" stroke="#3B78C2" stroke-width="2.5"/>
+<text x="338.0" y="405.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="600" fill="#0F2E52" text-anchor="middle">plan</text>
+<text x="102.0" y="448.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#5B6875" text-anchor="middle">follower</text>
+<text x="220.0" y="448.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#5B6875" text-anchor="middle">follower</text>
+<text x="338.0" y="448.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#0F2E52" text-anchor="middle">owner</text>
+<line x1="50" x2="390" y1="474" y2="474" stroke="#D5DCE3"/>
+<text x="50.0" y="504.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="500" fill="#1B2733" text-anchor="start">Working agents get a reminder.</text>
+<text x="50.0" y="532.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="500" fill="#1B2733" text-anchor="start">Waiting agents are told when they start,</text>
+<text x="50.0" y="554.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="500" fill="#1B2733" text-anchor="start">because tracking begins at launch.</text>
+<text x="50.0" y="584.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="500" fill="#1B2733" text-anchor="start">Finished agents are listed, not rerun.</text>
+<rect x="450" y="160" width="160" height="50" rx="10" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="530.0" y="191.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="600" fill="#1F2937" text-anchor="middle">Followers</text>
+<rect x="630" y="160" width="160" height="50" rx="10" fill="#E8F1FB" stroke="#3B78C2" stroke-width="2.5"/>
+<text x="710.0" y="191.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="600" fill="#0F2E52" text-anchor="middle">Owner</text>
+<path d="M530 210C530 232.0,530 232.0,530 252" fill="none" stroke="#6B7280" stroke-width="2" marker-end="url(#a)"/>
+<path d="M710 210C710 232.0,710 232.0,710 252" fill="none" stroke="#6B7280" stroke-width="2" marker-end="url(#a)"/>
+<rect x="450" y="256" width="160" height="112" rx="10" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="530.0" y="282.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="600" fill="#1F2937" text-anchor="middle">Contribution</text>
+<text x="530.0" y="306.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#1F2937" text-anchor="middle">one sentence</text>
+<text x="530.0" y="327.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#1F2937" text-anchor="middle">commits, diffs,</text>
+<text x="530.0" y="348.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#1F2937" text-anchor="middle">reports, outcome</text>
+<rect x="630" y="256" width="160" height="112" rx="10" fill="#E8F1FB" stroke="#3B78C2" stroke-width="2.5"/>
+<text x="710.0" y="282.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="600" fill="#0F2E52" text-anchor="middle">Return</text>
+<text x="710.0" y="306.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#0F2E52" text-anchor="middle">the answer, how</text>
+<text x="710.0" y="327.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#0F2E52" text-anchor="middle">to check it, and</text>
+<text x="710.0" y="348.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#0F2E52" text-anchor="middle">the evidence</text>
+<path d="M530 368C530 389.0,590 389.0,590 408" fill="none" stroke="#6B7280" stroke-width="2" marker-end="url(#a)"/>
+<path d="M710 368C710 389.0,650 389.0,650 408" fill="none" stroke="#6B7280" stroke-width="2" marker-end="url(#a)"/>
+<rect x="500" y="412" width="240" height="44" rx="10" fill="#E7F5EC" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="620.0" y="440.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="600" fill="#123D24" text-anchor="middle">The bead</text>
+<line x1="450" x2="790" y1="474" y2="474" stroke="#D5DCE3"/>
+<text x="450.0" y="504.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="500" fill="#1B2733" text-anchor="start">SASE fills in the facts itself. The</text>
+<text x="450.0" y="526.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="500" fill="#1B2733" text-anchor="start">sentence is optional.</text>
+<text x="450.0" y="556.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="500" fill="#1B2733" text-anchor="start">A contribution never wakes anyone and</text>
+<text x="450.0" y="578.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="500" fill="#1B2733" text-anchor="start">never closes the task.</text>
+<rect x="850" y="152" width="340" height="438" rx="8" fill="#FCFCFD" stroke="#E5E9ED" stroke-width="1"/>
+<rect x="862" y="166" width="316" height="104" rx="6" fill="#E7F5EC" stroke="#E7F5EC" stroke-width="0"/>
+<rect x="862" y="166" width="4" height="104" fill="#2E7D4F"/>
+<text x="878.0" y="190.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#123D24" text-anchor="start">✓ Review</text>
+<text x="878.0" y="215.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#123D24" text-anchor="start">Keeps the earliest copy of a contact</text>
+<text x="878.0" y="238.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#123D24" text-anchor="start">Verify: import one address twice</text>
+<text x="878.0" y="259.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#3F6B52" text-anchor="start">plan · opus · 14m</text>
+<text x="864.0" y="298.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#1B2733" text-anchor="start">Evidence (1)</text>
+<text x="864.0" y="321.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#3B78C2" text-anchor="start">•  4ad8c2b · open ↗</text>
+<rect x="862" y="338" width="316" height="238" rx="6" fill="#F3F4F6" stroke="#F3F4F6" stroke-width="0"/>
+<rect x="862" y="338" width="4" height="238" fill="#6B7280"/>
+<text x="878.0" y="362.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#1B2733" text-anchor="start">⌄ Contributions · 4 agents</text>
+<text x="878.0" y="390.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#1B2733" text-anchor="start">✓ cdx</text>
+<text x="946.0" y="390.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#5B6875" text-anchor="start">gpt · 6m</text>
+<text x="1166.0" y="390.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="500" fill="#2F66A8" text-anchor="end">report ↗</text>
+<text x="878.0" y="410.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#1B2733" text-anchor="start">Order by creation date</text>
+<text x="878.0" y="438.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#1B2733" text-anchor="start">✓ cld</text>
+<text x="946.0" y="438.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#5B6875" text-anchor="start">opus · 13m</text>
+<text x="1166.0" y="438.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="500" fill="#2F66A8" text-anchor="end">report ↗</text>
+<text x="878.0" y="458.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#1B2733" text-anchor="start">Equal dates need a rule</text>
+<text x="878.0" y="486.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#1B2733" text-anchor="start">✓ gem</text>
+<text x="946.0" y="486.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#5B6875" text-anchor="start">gemini · 9m · 2 tries</text>
+<text x="1166.0" y="486.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="500" fill="#2F66A8" text-anchor="end">report ↗</text>
+<text x="878.0" y="506.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#1B2733" text-anchor="start">Keep the input order on a tie</text>
+<text x="878.0" y="534.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#1B2733" text-anchor="start">✓ final</text>
+<text x="946.0" y="534.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#5B6875" text-anchor="start">opus · 14m</text>
+<text x="1166.0" y="534.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="500" fill="#2F66A8" text-anchor="end">report ↗</text>
+<text x="878.0" y="554.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#1B2733" text-anchor="start">Combined all three into one rule</text>
+</svg>

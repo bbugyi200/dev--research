@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="650" viewBox="0 0 1240 650">
+<rect width="1240" height="650" fill="#fff"/>
+<text x="30.0" y="46.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="28" font-weight="700" fill="#1B2733" text-anchor="start">Two edits, eight agents, nobody told</text>
+<text x="30.0" y="76.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#5B6875" text-anchor="start">A real planning swarm. The task text went into every prompt at minute 0, and SASE started tracking the owner at minute 42.</text>
+<line x1="150.0" x2="150.0" y1="144" y2="518" stroke="#E5E9ED" stroke-width="1"/>
+<text x="150.0" y="542.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#5B6875" text-anchor="middle">0</text>
+<line x1="285.0" x2="285.0" y1="144" y2="518" stroke="#E5E9ED" stroke-width="1"/>
+<text x="285.0" y="542.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#5B6875" text-anchor="middle">10</text>
+<line x1="420.0" x2="420.0" y1="144" y2="518" stroke="#E5E9ED" stroke-width="1"/>
+<text x="420.0" y="542.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#5B6875" text-anchor="middle">20</text>
+<line x1="555.0" x2="555.0" y1="144" y2="518" stroke="#E5E9ED" stroke-width="1"/>
+<text x="555.0" y="542.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#5B6875" text-anchor="middle">30</text>
+<line x1="690.0" x2="690.0" y1="144" y2="518" stroke="#E5E9ED" stroke-width="1"/>
+<text x="690.0" y="542.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#5B6875" text-anchor="middle">40</text>
+<line x1="825.0" x2="825.0" y1="144" y2="518" stroke="#E5E9ED" stroke-width="1"/>
+<text x="825.0" y="542.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#5B6875" text-anchor="middle">50</text>
+<line x1="960.0" x2="960.0" y1="144" y2="518" stroke="#E5E9ED" stroke-width="1"/>
+<text x="960.0" y="542.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#5B6875" text-anchor="middle">60</text>
+<text x="555.0" y="566.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#5B6875" text-anchor="middle">minutes since launch</text>
+<text x="134.0" y="177.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="500" fill="#1B2733" text-anchor="end">cdx</text>
+<line x1="150.0" x2="192.9" y1="171" y2="171" stroke="#C9CFD6" stroke-width="2" stroke-dasharray="2 5"/>
+<rect x="195.9" y="160" width="214.7" height="22" rx="4" fill="#C9CFD6"/>
+<text x="980.0" y="177.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#5B6875" text-anchor="start">not told</text>
+<text x="134.0" y="223.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="500" fill="#1B2733" text-anchor="end">cld</text>
+<line x1="150.0" x2="196.9" y1="217" y2="217" stroke="#C9CFD6" stroke-width="2" stroke-dasharray="2 5"/>
+<rect x="199.9" y="206" width="203.9" height="22" rx="4" fill="#C9CFD6"/>
+<text x="980.0" y="223.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#5B6875" text-anchor="start">not told</text>
+<text x="134.0" y="269.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="500" fill="#1B2733" text-anchor="end">grk</text>
+<line x1="150.0" x2="198.3" y1="263" y2="263" stroke="#C9CFD6" stroke-width="2" stroke-dasharray="2 5"/>
+<rect x="201.3" y="252" width="245.7" height="22" rx="4" fill="#C9CFD6"/>
+<text x="980.0" y="269.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#5B6875" text-anchor="start">not told</text>
+<text x="134.0" y="315.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="500" fill="#1B2733" text-anchor="end">gem</text>
+<line x1="150.0" x2="199.7" y1="309" y2="309" stroke="#C9CFD6" stroke-width="2" stroke-dasharray="2 5"/>
+<rect x="202.7" y="298" width="207.9" height="22" rx="4" fill="#C9CFD6"/>
+<text x="980.0" y="315.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#5B6875" text-anchor="start">not told</text>
+<text x="134.0" y="361.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="500" fill="#1B2733" text-anchor="end">final</text>
+<line x1="150.0" x2="504.8" y1="355" y2="355" stroke="#C9CFD6" stroke-width="2" stroke-dasharray="2 5"/>
+<rect x="507.8" y="344" width="186.3" height="22" rx="4" fill="#C9CFD6"/>
+<text x="980.0" y="361.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#5B6875" text-anchor="start">not told</text>
+<text x="134.0" y="407.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="500" fill="#1B2733" text-anchor="end">image</text>
+<line x1="150.0" x2="712.6" y1="401" y2="401" stroke="#C9CFD6" stroke-width="2" stroke-dasharray="2 5"/>
+<rect x="715.6" y="390" width="104.0" height="22" rx="4" fill="#C9CFD6"/>
+<text x="980.0" y="407.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#5B6875" text-anchor="start">not told</text>
+<text x="134.0" y="453.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="500" fill="#1B2733" text-anchor="end">linker</text>
+<line x1="150.0" x2="834.1" y1="447" y2="447" stroke="#C9CFD6" stroke-width="2" stroke-dasharray="2 5"/>
+<rect x="837.1" y="436" width="60.8" height="22" rx="4" fill="#C9CFD6"/>
+<text x="980.0" y="453.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#5B6875" text-anchor="start">not told</text>
+<text x="134.0" y="499.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#0F2E52" text-anchor="end">plan</text>
+<line x1="150.0" x2="716.7" y1="493" y2="493" stroke="#3B78C2" stroke-width="2" stroke-dasharray="2 5"/>
+<rect x="719.7" y="482" width="191.7" height="22" rx="4" fill="#3B78C2"/>
+<text x="980.0" y="490.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="16" font-weight="600" fill="#0F2E52" text-anchor="start">owner · edits marked</text>
+<text x="980.0" y="509.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="16" font-weight="600" fill="#0F2E52" text-anchor="start">as already known</text>
+<line x1="220.2" x2="220.2" y1="138" y2="518" stroke="#C77C02" stroke-width="2.5"/>
+<circle cx="220.2" cy="136" r="6" fill="#C77C02" stroke="#fff" stroke-width="2"/>
+<line x1="294.4" x2="294.4" y1="138" y2="518" stroke="#C77C02" stroke-width="2.5"/>
+<circle cx="294.4" cy="136" r="6" fill="#C77C02" stroke="#fff" stroke-width="2"/>
+<text x="216.2" y="122.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#8A5600" text-anchor="middle">Edit 1</text>
+<text x="298.4" y="122.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#8A5600" text-anchor="middle">Edit 2</text>
+<circle cx="563.8" cy="355" r="6" fill="#fff" stroke="#1B2733" stroke-width="2"/>
+<line x1="150" x2="186" y1="611" y2="611" stroke="#9AA3AD" stroke-width="2" stroke-dasharray="2 5"/>
+<text x="194.0" y="616.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#5B6875" text-anchor="start">waiting, prompt already written</text>
+<rect x="440" y="601" width="34" height="18" rx="4" fill="#C9CFD6"/>
+<text x="482.0" y="616.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#5B6875" text-anchor="start">working</text>
+<rect x="568" y="601" width="34" height="18" rx="4" fill="#3B78C2"/>
+<text x="610.0" y="616.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#5B6875" text-anchor="start">owner working</text>
+<circle cx="752" cy="610" r="6" fill="#fff" stroke="#1B2733" stroke-width="2"/>
+<text x="766.0" y="616.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#5B6875" text-anchor="start">chose to read the bead anyway</text>
+</svg>

@@ -136,7 +136,7 @@ already makes these distinctions.
 
 ## What exists, and what breaks if we simply turn it on
 
-The [one-owner swarm study](swarm_blocks_one_owner/swarm_blocks_one_owner__final.md) and the
+The [one-owner swarm study](../swarm_blocks_one_owner/swarm_blocks_one_owner__final.md) and the
 approved plan for “Swarms in SASE Blocks” agree on a single delivery path. I checked the linked
 task and read the plan and its prior research. At the inspected revisions the declared-swarm
 path exists. Treat general block planning, `swarm_owner` and `wait.results` from the parallel
@@ -562,5 +562,5 @@ waiting owner should see the correction before deciding, and the final page shou
 work was used and which alternatives were tried. That delivers the useful part of shared
 assignment while keeping one person or agent accountable for the answer.
 
-[Related study on choosing one owner](swarm_blocks_one_owner/swarm_blocks_one_owner__final.md) ·
-[All topics](public_repositories.md)
+[Related study on choosing one owner](../swarm_blocks_one_owner/swarm_blocks_one_owner__final.md) ·
+[All topics](../public_repositories.md)
