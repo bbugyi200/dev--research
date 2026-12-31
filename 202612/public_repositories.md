@@ -70,6 +70,12 @@ for the implemented behavior.
 | [Copies of linked tasks](recursive_task_snapshots/recursive_task_snapshots__final.md) | Why a copy follows outgoing links, stops at beads, and keeps further tasks in the same file. |
 | [Linked research reports](bob_task_report_links/bob_task_report_links.md) | Why beads name confirmed research reports on existing Linked Tasks rows, omit their own agents' reports, gate private repositories, and fix cross-project audited reads first. |
 
+## [sase-org/sase](https://github.com/sase-org/sase)
+
+| Research | What it covers |
+| -------- | -------------- |
+| [Bead followers: everyone hears you, one agent answers](bead_followers/bead_followers__final.md) | Why every agent in a task's swarm hears an edit, why only one owner returns the task, and why followers do not wake each other. |
+
 ## Earlier filenames
 
 Two keyboard-overlay studies circulated under a second filename. Both names lead to
