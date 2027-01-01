@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="330" viewBox="0 0 920 330" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Blending loses to picking, and improving the pick beats picking alone</title>
+<desc id="d">Left: picking the best answer won 61 percent of comparisons with a single agent, blending all answers won 31 percent. Right: picking a plan and improving it solved 55.6 percent of issues, the same pick unimproved solved 46.5 percent.</desc>
+<rect width="920" height="330" fill="#ffffff"/>
+<text x="40" y="38" font-size="17" fill="#191919" font-weight="700" text-anchor="start">Blending loses to picking</text>
+<text x="40" y="62" font-size="12.5" fill="#555555" font-weight="400" text-anchor="start">Win rate against one agent’s answer; ties count half.</text>
+<text x="40" y="80" font-size="12.5" fill="#555555" font-weight="400" text-anchor="start">42 mixed tasks, independent AI judges</text>
+<line x1="230.0" y1="104" x2="230.0" y2="268" stroke="#777" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="230.0" y="288" font-size="12" fill="#555555" font-weight="400" text-anchor="middle">50% = no better than one agent</text>
+<text x="40" y="126" font-size="14" fill="#191919" font-weight="600" text-anchor="start">Pick the best answer</text>
+<path d="M40 136h228.18a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-228.18z" fill="#257de0"/>
+<text x="282.18" y="152" font-size="15" fill="#191919" font-weight="700" text-anchor="start">61%</text>
+<text x="40" y="204" font-size="14" fill="#191919" font-weight="600" text-anchor="start">Blend all the answers</text>
+<path d="M40 214h114.56a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-114.56z" fill="#9aa1a9"/>
+<text x="168.56" y="230" font-size="15" fill="#191919" font-weight="700" text-anchor="start">31%</text>
+<text x="500" y="38" font-size="17" fill="#191919" font-weight="700" text-anchor="start">Improving the pick beats just picking</text>
+<text x="500" y="62" font-size="12.5" fill="#555555" font-weight="400" text-anchor="start">Share of coding issues solved.</text>
+<text x="500" y="80" font-size="12.5" fill="#555555" font-weight="400" text-anchor="start">198 issues, same candidates, same coding agent</text>
+<text x="500" y="126" font-size="14" fill="#191919" font-weight="600" text-anchor="start">Pick the best plan, then improve it</text>
+<path d="M500 136h207.28a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-207.28z" fill="#257de0"/>
+<text x="721.28" y="152" font-size="15" fill="#191919" font-weight="700" text-anchor="start">55.6%</text>
+<text x="500" y="186" font-size="14" fill="#191919" font-weight="600" text-anchor="start">Coding agent alone, no plan</text>
+<path d="M500 196h180.3a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-180.3z" fill="#9aa1a9"/>
+<text x="694.3" y="212" font-size="15" fill="#191919" font-weight="700" text-anchor="start">48.5%</text>
+<text x="500" y="246" font-size="14" fill="#191919" font-weight="600" text-anchor="start">Pick the best plan and stop</text>
+<path d="M500 256h172.7a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-172.7z" fill="#9aa1a9"/>
+<text x="686.7" y="272" font-size="15" fill="#191919" font-weight="700" text-anchor="start">46.5%</text>
+<text x="40" y="318" font-size="12" fill="#555555" font-weight="400" text-anchor="start">Two separate studies with different measures, so compare bars only within a panel.</text>
+</svg>
