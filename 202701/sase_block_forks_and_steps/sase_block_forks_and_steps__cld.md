@@ -219,4 +219,4 @@ If you want less, phase 1 plus its client wiring is a good place to stop. It rea
 - Clients: bob-plugins `plugins/bob-sase/src/050-client.js`, `068-completion.js`, `069-card.js`; bob-mac-capture `SaseEditorPaint.swift`, `SaseLspStore.swift`.
 - Step splitting: sase-core `agent_launch/fanout.rs`, `split_multi_prompt_segments`.
 - bob-cli decisions: `recipe-completion-has-one-contract`, `mac-capture-is-a-thin-client`, `capture-keystrokes-have-latency-budgets`.
-- Background: [How to use swarm blocks](bob_swarm_blocks_how_to__final.md).
+- Background: [How to use swarm blocks](../bob_swarm_blocks_how_to__final.md).

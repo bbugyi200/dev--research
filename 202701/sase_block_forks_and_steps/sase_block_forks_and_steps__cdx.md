@@ -386,5 +386,5 @@ and reserve agent counts for a verified preview. The release test is simple. A w
 able to change the first model in a dense pasted recipe, add a comparison that waits, and undo
 either change without touching a sibling, the task header or another capture.
 
-[Related study on swarm ownership](../202612/swarm_blocks_one_owner/swarm_blocks_one_owner__final.md)
-· [All topics](../202612/public_repositories.md)
+[Related study on swarm ownership](../../202612/swarm_blocks_one_owner/swarm_blocks_one_owner__final.md)
+· [All topics](../../202612/public_repositories.md)
